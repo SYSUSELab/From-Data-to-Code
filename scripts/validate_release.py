@@ -76,12 +76,12 @@ def main():
     links = read('rq3/path_evidence_links.csv')
     summaries = unique(read('rq3/mapping_summary.csv'), 'mapping_id')
     assert len(assignments) == 101 and len(definitions) == 12 and len(taxonomy) == 25
-    assert len(evidence) == 105 and len(links) == 107
+    assert len(evidence) == 105 and len(links) == 108
     assert len({r['study_id'] for r in assignments.values()}) == 67
     fact_keys = {(r['study_id'], r['mapping_id'], r['rq2_source_id'], r['rq1_target_id']) for r in assignments.values()}
     assert len(fact_keys) == 101
     linked = defaultdict(set)
-    assert len({(r['path_assignment_id'], r['evidence_id']) for r in links}) == 107
+    assert len({(r['path_assignment_id'], r['evidence_id']) for r in links}) == 108
     for link in links:
         fact = assignments[link['path_assignment_id']]
         ev = evidence[link['evidence_id']]
@@ -198,6 +198,9 @@ def main():
     assert len(retained) == 94 and len({r['mapping_id'] for r in retained}) == 12
     assert sum(r['rq1_target_id'] == 'RQ1_COR' for r in retained) == 58
 
+    import subprocess
+    import sys
+    subprocess.run([sys.executable, str(ROOT / 'scripts' / 'reproduce_synthesis.py')], check=True)
     published_files = sorted(p for p in DATA.rglob('*') if p.is_file() and p.suffix in {'.csv', '.json'} and p.name != 'checksums.json')
     hashes = {str(p.relative_to(ROOT)): hashlib.sha256(p.read_bytes()).hexdigest() for p in published_files}
     checksum_path = DATA / 'checksums.json'
@@ -211,7 +214,7 @@ def main():
         f'| Independent total scores | 134 candidates; three raters; interval alpha {alpha:.6f} |',
         '| RQ1 / RQ2 memberships | 195 / 165; 8 / 13 headings |',
         '| Final RQ3 graph | 101 unique assignments; 67 papers; 12 families |',
-        '| Used evidence and normalized links | 105 / 107 |',
+        '| Used evidence and normalized links | 105 / 108 |',
         '| Atomic branches / combined nodes / edges | 25 / 33 / 37 |',
         '| Split panels | 27 nodes / 27 edges; 20 nodes / 23 edges; matching family geometry |',
         '| Flow conservation | 101 per layer; matching inflow and outflow |',
@@ -219,11 +222,12 @@ def main():
         '| Automation existence crosswalk | 21 rows; 8 code / 13 data headings |',
         '| Publication snapshot | 2026-08-29; 76 verified reviewed / 74 archival papers |',
         '| Author-overlap sensitivity | 18 overlapping papers; removing 7 preprints leaves 94 assignments |',
+        '| Evidence and sensitivity | All distributed result tables reproduced |',
         '| Source identities, links, and data checksums | Passed |', '',
         'The checks establish structural and arithmetic consistency. They do not establish the correctness of every substantive interpretation or external paper claim.', '',
     ]
     (DATA / 'validation_report.md').write_text('\n'.join(lines), encoding='utf-8')
-    print(f'Validated 114 papers, 101 assignments, 105 evidence rows, 107 links; interval alpha={alpha:.6f}.')
+    print(f'Validated 114 papers, 101 assignments, 105 evidence rows, 108 links; interval alpha={alpha:.6f}.')
 
 
 if __name__ == '__main__':

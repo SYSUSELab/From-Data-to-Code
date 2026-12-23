@@ -46,7 +46,7 @@ def code_taxonomy():
     descriptions = {
         'Correctness': 'Syntax, logic, API, and dependency failures.',
         'Security': 'Weaknesses permitting exploitation or unsafe execution.',
-        'Compliance': 'Licensing, privacy, harmful-content, and rights concerns.',
+        'Compliance': 'Licensing, privacy, discrimination, harmful content and other rights concerns.',
         'Robustness': 'Failures under abnormal inputs or runtime disruptions.',
         'Maintainability': 'Structure and coupling that impede modification.',
         'Understandability': 'Naming, comments, or expressions that obscure intent.',

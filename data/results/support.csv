@@ -1,0 +1,475 @@
+sample,level,key,label,n_studies,study_ids
+all,rq4,generated_code_detection_01,Test-Based Execution Analysis,43,S008|S010|S012|S015|S018|S020|S021|S022|S023|S026|S027|S032|S035|S036|S038|S041|S043|S045|S048|S049|S050|S052|S057|S059|S060|S061|S073|S082|S083|S086|S088|S091|S092|S098|S102|S103|S104|S105|S106|S107|S109|S110|S113
+all,rq4,generated_code_detection_02,Resource and Performance Measurement,3,S026|S036|S113
+all,rq4,generated_code_detection_03,Rule-Based Detection,27,S001|S007|S008|S013|S014|S015|S016|S017|S018|S019|S021|S022|S024|S033|S037|S040|S041|S045|S048|S049|S052|S058|S065|S066|S083|S105|S108
+all,rq4,generated_code_detection_04,Human Review and Manual Inspection,14,S007|S009|S015|S018|S019|S020|S021|S022|S027|S049|S086|S091|S106|S112
+all,rq4,generated_code_detection_05,LLM-Based Evaluation,10,S020|S025|S042|S044|S058|S074|S084|S102|S105|S111
+all,rq4,generated_code_detection_06,Task-Specific Learned Detection,3,S025|S030|S046
+all,rq4,training_data_detection_01,Execution-Based Validation,3,S004|S055|S056
+all,rq4,training_data_detection_02,"Syntax, Rule, Metadata, and Overlap Checks",25,S002|S003|S004|S048|S050|S055|S059|S060|S061|S064|S067|S068|S070|S071|S078|S082|S085|S087|S090|S092|S093|S094|S096|S097|S114
+all,rq4,training_data_detection_03,Human-in-the-Loop Review,8,S003|S005|S055|S064|S085|S086|S095|S114
+all,rq4,training_data_detection_04,Provenance and Version-History Audit,1,S087
+all,rq4,training_data_detection_05,Model-Membership and Attribution Audit,2,S075|S099
+all,rq4,training_data_detection_06,LLM-Based Dataset Screening,13,S003|S004|S005|S050|S053|S054|S055|S056|S061|S070|S072|S085|S092
+all,rq4,training_data_detection_07,Task-Specific Learned Classifiers,5,S002|S005|S072|S078|S094
+all,rq5,generated_code_mitigation_01,Model Adaptation and Fine-Tuning,6,S014|S016|S057|S060|S100|S103
+all,rq5,generated_code_mitigation_02,Reward-Guided Training,3,S040|S045|S057
+all,rq5,generated_code_mitigation_03,Training-Time Repetition Control,1,S067
+all,rq5,generated_code_mitigation_04,Prompt Constraints,4,S001|S013|S027|S106
+all,rq5,generated_code_mitigation_05,Privacy-Preserving Input Transformation,1,S076
+all,rq5,generated_code_mitigation_06,Retrieval-Augmented Generation,5,S014|S024|S109|S110|S112
+all,rq5,generated_code_mitigation_07,Decoding-Time Intervention,3,S066|S107|S111
+all,rq5,generated_code_mitigation_08,Feedback-Guided Regeneration,4,S014|S032|S052|S105
+all,rq5,generated_code_mitigation_09,Deterministic Repair and Transformation,2,S001|S108
+all,rq5,training_data_mitigation_01,Execution-Feedback-Based Filtering,6,S004|S054|S055|S056|S058|S081
+all,rq5,training_data_mitigation_02,"Deterministic Validation, Filtering, Sanitization, and Deduplication",15,S002|S003|S004|S048|S050|S054|S055|S058|S061|S064|S078|S080|S081|S090|S094
+all,rq5,training_data_mitigation_03,LLM Scoring or Judging,8,S003|S004|S005|S053|S054|S055|S056|S058
+all,rq5,training_data_mitigation_04,Learned Quality or Relevance Scorers,5,S002|S005|S046|S058|S078
+all,rq5,training_data_mitigation_05,Manual Review and Curation,4,S003|S055|S057|S064
+all,rq5,training_data_mitigation_06,Mixture Design and Quality-Aware Sampling,6,S003|S005|S053|S055|S063|S081
+all,rq5,training_data_mitigation_07,LLM-Based Rewriting and Semantic Correction,3,S050|S053|S092
+all,rq5,training_data_mitigation_08,Rule- or Tool-Based Transformation,1,S092
+all,rq5,training_data_mitigation_09,Curated-Source Expansion,2,S064|S081
+all,rq5,training_data_mitigation_10,Synthetic Data Generation,13,S004|S006|S053|S054|S056|S057|S058|S060|S081|S090|S100|S103|S104
+all,rq1,Compliance,Compliance,14,S019|S030|S031|S032|S033|S034|S075|S076|S081|S082|S086|S087|S091|S114
+all,rq1,Correctness,Correctness,74,S001|S002|S003|S004|S006|S008|S009|S010|S012|S013|S014|S015|S016|S020|S021|S022|S023|S024|S025|S029|S031|S035|S039|S040|S041|S042|S043|S044|S045|S046|S047|S048|S049|S050|S052|S057|S059|S060|S061|S064|S068|S069|S070|S071|S072|S073|S074|S077|S080|S081|S082|S083|S084|S086|S087|S088|S089|S090|S091|S092|S094|S095|S097|S098|S100|S102|S103|S104|S105|S107|S109|S110|S112|S114
+all,rq1,Efficiency,Efficiency,22,S010|S011|S012|S022|S023|S026|S035|S036|S040|S042|S044|S048|S049|S059|S073|S083|S084|S088|S089|S105|S106|S113
+all,rq1,Generation Derailment,Generation Derailment,11,S009|S015|S021|S066|S073|S081|S083|S095|S101|S105|S108
+all,rq1,Maintainability,Maintainability,23,S008|S015|S022|S025|S040|S042|S043|S044|S045|S047|S048|S049|S051|S052|S058|S065|S073|S083|S084|S091|S092|S105|S106
+all,rq1,Robustness,Robustness,11,S021|S022|S024|S040|S049|S083|S084|S088|S105|S106|S111
+all,rq1,Security,Security,27,S007|S016|S017|S018|S019|S022|S023|S025|S037|S038|S039|S040|S041|S044|S045|S047|S048|S049|S082|S087|S088|S089|S091|S102|S105|S112|S114
+all,rq1,Understandability,Understandability,13,S042|S046|S049|S058|S060|S065|S073|S086|S091|S092|S103|S105|S106
+all,rq2,Compliance,Compliance,6,S030|S075|S086|S087|S091|S099
+all,rq2,Compliance and Security Risks (Textual),Compliance and Security Risks (Textual),5,S076|S082|S085|S091|S094
+all,rq2,Correctness,Correctness,21,S001|S002|S010|S013|S014|S021|S047|S048|S050|S068|S077|S086|S087|S089|S090|S091|S092|S094|S100|S110|S114
+all,rq2,Data Contamination Risks,Data Contamination Risks,7,S006|S064|S073|S078|S085|S088|S097
+all,rq2,Distribution Imbalance Issues,Distribution Imbalance Issues,29,S001|S005|S006|S011|S024|S029|S042|S046|S047|S059|S060|S063|S064|S069|S073|S077|S079|S081|S082|S083|S085|S086|S090|S091|S092|S093|S094|S104|S114
+all,rq2,Efficiency,Efficiency,6,S011|S012|S048|S050|S089|S103
+all,rq2,Inadequate Diversity,Inadequate Diversity,26,S003|S004|S009|S010|S014|S015|S023|S031|S037|S039|S047|S049|S057|S070|S080|S081|S083|S085|S086|S090|S091|S095|S100|S104|S110|S112
+all,rq2,Low-Value Data,Low-Value Data,19,S002|S005|S006|S016|S046|S059|S060|S061|S064|S068|S071|S072|S078|S082|S085|S090|S091|S092|S094
+all,rq2,Maintainability,Maintainability,8,S002|S048|S050|S058|S065|S086|S087|S092
+all,rq2,Redundancy Issues,Redundancy Issues,16,S005|S010|S059|S063|S064|S067|S078|S081|S085|S090|S091|S092|S093|S094|S097|S108
+all,rq2,Robustness,Robustness,2,S002|S106
+all,rq2,Security,Security,13,S007|S017|S018|S019|S037|S041|S048|S064|S082|S087|S089|S112|S114
+all,rq2,Understandability,Understandability,7,S002|S058|S072|S086|S090|S092|S103
+all,rq3_subtype,M01,Obsolete or Deprecated API Examples to Generated API/Dependency Correctness Failures,3,S001|S021|S086
+all,rq3_subtype,M02,Incorrect or Buggy Training Code to Generated Correctness Failures,12,S010|S013|S014|S047|S048|S050|S077|S086|S087|S089|S094|S100
+all,rq3_subtype,M03,Insecure Training Code to Generated Security Weaknesses,10,S007|S017|S018|S019|S037|S082|S087|S089|S112|S114
+all,rq3_subtype,M04,Non-compliant Training Code to Generated Compliance Violations,3,S041|S075|S087
+all,rq3_subtype,M05,Secrets in Training Code to Generated Privacy Disclosures,3,S030|S075|S082
+all,rq3_subtype,M06,Unmaintainable Training Code to Generated Maintainability Problems,1,S065
+all,rq3_subtype,M07,Unclear Training Code to Generated Understandability Problems,2,S086|S103
+all,rq3_subtype,M09,Inefficient Training Code to Inefficient Generated Code,4,S011|S012|S089|S103
+all,rq3_subtype,M11,Low-Value or Misaligned Supervision to Generated Correctness Failures,10,S002|S016|S059|S060|S061|S071|S072|S090|S091|S092
+all,rq3_subtype,M12,Low-Value Comment Supervision to Generated Understandability Problems,1,S046
+all,rq3_subtype,M13,Misleading Security Supervision to Generated Security Weaknesses,1,S016
+all,rq3_subtype,M14,Training-Data Redundancy to Generated Correctness Failures,2,S010|S059
+all,rq3_subtype,M15,Training-Data Redundancy to Repetitive or Truncated Generations,1,S108
+all,rq3_subtype,M16,Distribution Imbalance to Uneven Generated-Code Correctness,14,S001|S006|S024|S029|S059|S064|S069|S077|S082|S083|S090|S094|S104|S114
+all,rq3_subtype,M17,Style Distribution Imbalance to Constraint-Following Derailment,1,S073
+all,rq3_subtype,M18,Distribution Imbalance to Generated-Code Inefficiency,2,S011|S042
+all,rq3_subtype,M19,"Insufficient Task, Domain, API, or Temporal Coverage to Generated Correctness Failures",18,S003|S004|S009|S014|S015|S023|S031|S039|S047|S057|S070|S080|S081|S091|S100|S104|S110|S112
+all,rq3_subtype,M20,Insufficient Security or Current-Library Coverage to Generated Security Weaknesses,2,S039|S049
+all,rq3_subtype,M21,Insufficient Performance-Knowledge Coverage to Generated-Code Inefficiency,1,S010
+all,rq3_subtype,M22,Insufficient Instruction or Task-Format Coverage to Generation Derailment,3,S037|S081|S105
+all,rq3_subtype,M23,Potential Training--Evaluation Overlap to Correctness Gaps on Unfamiliar Code,2,S088|S097
+all,rq3_subtype,M24,Training--Evaluation Contamination to Generation Derailment,1,S073
+all,rq3_subtype,M25,Textual Privacy or Compliance Risk to Generated Compliance Violations,2,S082|S091
+all,rq3_subtype,M27,Code/Text Training-Composition Imbalance to Generated Maintainability Problems,1,S042
+all,rq3_subtype,M28,Training-Code Fault-Tolerance Patterns and Generated Robustness,1,S106
+all,rq3_subtype,M29,Training-Code Fault-Tolerance Defects and Generated-Test Correctness,1,S002
+reviewed,rq4,generated_code_detection_01,Test-Based Execution Analysis,30,S008|S010|S012|S018|S020|S021|S023|S026|S027|S032|S036|S038|S043|S045|S048|S049|S050|S052|S057|S059|S086|S088|S091|S092|S098|S102|S104|S106|S107|S113
+reviewed,rq4,generated_code_detection_02,Resource and Performance Measurement,3,S026|S036|S113
+reviewed,rq4,generated_code_detection_03,Rule-Based Detection,18,S001|S007|S008|S013|S014|S016|S018|S019|S021|S024|S037|S040|S045|S048|S049|S052|S065|S066
+reviewed,rq4,generated_code_detection_04,Human Review and Manual Inspection,12,S007|S009|S018|S019|S020|S021|S027|S049|S086|S091|S106|S112
+reviewed,rq4,generated_code_detection_05,LLM-Based Evaluation,5,S020|S042|S044|S084|S102
+reviewed,rq4,generated_code_detection_06,Task-Specific Learned Detection,1,S030
+reviewed,rq4,training_data_detection_01,Execution-Based Validation,0,
+reviewed,rq4,training_data_detection_02,"Syntax, Rule, Metadata, and Overlap Checks",17,S002|S048|S050|S059|S067|S070|S071|S078|S085|S087|S090|S092|S093|S094|S096|S097|S114
+reviewed,rq4,training_data_detection_03,Human-in-the-Loop Review,5,S005|S085|S086|S095|S114
+reviewed,rq4,training_data_detection_04,Provenance and Version-History Audit,1,S087
+reviewed,rq4,training_data_detection_05,Model-Membership and Attribution Audit,2,S075|S099
+reviewed,rq4,training_data_detection_06,LLM-Based Dataset Screening,6,S005|S050|S070|S072|S085|S092
+reviewed,rq4,training_data_detection_07,Task-Specific Learned Classifiers,5,S002|S005|S072|S078|S094
+reviewed,rq5,generated_code_mitigation_01,Model Adaptation and Fine-Tuning,3,S014|S016|S057
+reviewed,rq5,generated_code_mitigation_02,Reward-Guided Training,3,S040|S045|S057
+reviewed,rq5,generated_code_mitigation_03,Training-Time Repetition Control,1,S067
+reviewed,rq5,generated_code_mitigation_04,Prompt Constraints,4,S001|S013|S027|S106
+reviewed,rq5,generated_code_mitigation_05,Privacy-Preserving Input Transformation,0,
+reviewed,rq5,generated_code_mitigation_06,Retrieval-Augmented Generation,3,S014|S024|S112
+reviewed,rq5,generated_code_mitigation_07,Decoding-Time Intervention,2,S066|S107
+reviewed,rq5,generated_code_mitigation_08,Feedback-Guided Regeneration,3,S014|S032|S052
+reviewed,rq5,generated_code_mitigation_09,Deterministic Repair and Transformation,1,S001
+reviewed,rq5,training_data_mitigation_01,Execution-Feedback-Based Filtering,0,
+reviewed,rq5,training_data_mitigation_02,"Deterministic Validation, Filtering, Sanitization, and Deduplication",6,S002|S048|S050|S078|S090|S094
+reviewed,rq5,training_data_mitigation_03,LLM Scoring or Judging,1,S005
+reviewed,rq5,training_data_mitigation_04,Learned Quality or Relevance Scorers,3,S002|S005|S078
+reviewed,rq5,training_data_mitigation_05,Manual Review and Curation,1,S057
+reviewed,rq5,training_data_mitigation_06,Mixture Design and Quality-Aware Sampling,2,S005|S063
+reviewed,rq5,training_data_mitigation_07,LLM-Based Rewriting and Semantic Correction,2,S050|S092
+reviewed,rq5,training_data_mitigation_08,Rule- or Tool-Based Transformation,1,S092
+reviewed,rq5,training_data_mitigation_09,Curated-Source Expansion,0,
+reviewed,rq5,training_data_mitigation_10,Synthetic Data Generation,3,S057|S090|S104
+reviewed,rq1,Compliance,Compliance,10,S019|S030|S031|S032|S034|S075|S086|S087|S091|S114
+reviewed,rq1,Correctness,Correctness,47,S001|S002|S008|S009|S010|S012|S013|S014|S016|S020|S021|S023|S024|S031|S040|S042|S043|S044|S045|S048|S049|S050|S052|S057|S059|S069|S070|S071|S072|S077|S084|S086|S087|S088|S089|S090|S091|S092|S094|S095|S097|S098|S102|S104|S107|S112|S114
+reviewed,rq1,Efficiency,Efficiency,17,S010|S011|S012|S023|S026|S036|S040|S042|S044|S048|S049|S059|S084|S088|S089|S106|S113
+reviewed,rq1,Generation Derailment,Generation Derailment,5,S009|S021|S066|S095|S101
+reviewed,rq1,Maintainability,Maintainability,15,S008|S040|S042|S043|S044|S045|S048|S049|S051|S052|S065|S084|S091|S092|S106
+reviewed,rq1,Robustness,Robustness,7,S021|S024|S040|S049|S084|S088|S106
+reviewed,rq1,Security,Security,19,S007|S016|S018|S019|S023|S037|S038|S040|S044|S045|S048|S049|S087|S088|S089|S091|S102|S112|S114
+reviewed,rq1,Understandability,Understandability,7,S042|S049|S065|S086|S091|S092|S106
+reviewed,rq2,Compliance,Compliance,6,S030|S075|S086|S087|S091|S099
+reviewed,rq2,Compliance and Security Risks (Textual),Compliance and Security Risks (Textual),3,S085|S091|S094
+reviewed,rq2,Correctness,Correctness,17,S001|S002|S010|S013|S014|S021|S048|S050|S077|S086|S087|S089|S090|S091|S092|S094|S114
+reviewed,rq2,Data Contamination Risks,Data Contamination Risks,4,S078|S085|S088|S097
+reviewed,rq2,Distribution Imbalance Issues,Distribution Imbalance Issues,19,S001|S005|S011|S024|S042|S059|S063|S069|S077|S079|S085|S086|S090|S091|S092|S093|S094|S104|S114
+reviewed,rq2,Efficiency,Efficiency,5,S011|S012|S048|S050|S089
+reviewed,rq2,Inadequate Diversity,Inadequate Diversity,16,S009|S010|S014|S023|S031|S037|S049|S057|S070|S085|S086|S090|S091|S095|S104|S112
+reviewed,rq2,Low-Value Data,Low-Value Data,12,S002|S005|S016|S059|S071|S072|S078|S085|S090|S091|S092|S094
+reviewed,rq2,Maintainability,Maintainability,7,S002|S048|S050|S065|S086|S087|S092
+reviewed,rq2,Redundancy Issues,Redundancy Issues,13,S005|S010|S059|S063|S067|S078|S085|S090|S091|S092|S093|S094|S097
+reviewed,rq2,Robustness,Robustness,2,S002|S106
+reviewed,rq2,Security,Security,9,S007|S018|S019|S037|S048|S087|S089|S112|S114
+reviewed,rq2,Understandability,Understandability,5,S002|S072|S086|S090|S092
+reviewed,rq3_subtype,M01,Obsolete or Deprecated API Examples to Generated API/Dependency Correctness Failures,3,S001|S021|S086
+reviewed,rq3_subtype,M02,Incorrect or Buggy Training Code to Generated Correctness Failures,10,S010|S013|S014|S048|S050|S077|S086|S087|S089|S094
+reviewed,rq3_subtype,M03,Insecure Training Code to Generated Security Weaknesses,8,S007|S018|S019|S037|S087|S089|S112|S114
+reviewed,rq3_subtype,M04,Non-compliant Training Code to Generated Compliance Violations,2,S075|S087
+reviewed,rq3_subtype,M05,Secrets in Training Code to Generated Privacy Disclosures,2,S030|S075
+reviewed,rq3_subtype,M06,Unmaintainable Training Code to Generated Maintainability Problems,1,S065
+reviewed,rq3_subtype,M07,Unclear Training Code to Generated Understandability Problems,1,S086
+reviewed,rq3_subtype,M09,Inefficient Training Code to Inefficient Generated Code,3,S011|S012|S089
+reviewed,rq3_subtype,M11,Low-Value or Misaligned Supervision to Generated Correctness Failures,8,S002|S016|S059|S071|S072|S090|S091|S092
+reviewed,rq3_subtype,M12,Low-Value Comment Supervision to Generated Understandability Problems,0,
+reviewed,rq3_subtype,M13,Misleading Security Supervision to Generated Security Weaknesses,1,S016
+reviewed,rq3_subtype,M14,Training-Data Redundancy to Generated Correctness Failures,2,S010|S059
+reviewed,rq3_subtype,M15,Training-Data Redundancy to Repetitive or Truncated Generations,0,
+reviewed,rq3_subtype,M16,Distribution Imbalance to Uneven Generated-Code Correctness,9,S001|S024|S059|S069|S077|S090|S094|S104|S114
+reviewed,rq3_subtype,M17,Style Distribution Imbalance to Constraint-Following Derailment,0,
+reviewed,rq3_subtype,M18,Distribution Imbalance to Generated-Code Inefficiency,2,S011|S042
+reviewed,rq3_subtype,M19,"Insufficient Task, Domain, API, or Temporal Coverage to Generated Correctness Failures",9,S009|S014|S023|S031|S057|S070|S091|S104|S112
+reviewed,rq3_subtype,M20,Insufficient Security or Current-Library Coverage to Generated Security Weaknesses,1,S049
+reviewed,rq3_subtype,M21,Insufficient Performance-Knowledge Coverage to Generated-Code Inefficiency,1,S010
+reviewed,rq3_subtype,M22,Insufficient Instruction or Task-Format Coverage to Generation Derailment,1,S037
+reviewed,rq3_subtype,M23,Potential Training--Evaluation Overlap to Correctness Gaps on Unfamiliar Code,2,S088|S097
+reviewed,rq3_subtype,M24,Training--Evaluation Contamination to Generation Derailment,0,
+reviewed,rq3_subtype,M25,Textual Privacy or Compliance Risk to Generated Compliance Violations,1,S091
+reviewed,rq3_subtype,M27,Code/Text Training-Composition Imbalance to Generated Maintainability Problems,1,S042
+reviewed,rq3_subtype,M28,Training-Code Fault-Tolerance Patterns and Generated Robustness,1,S106
+reviewed,rq3_subtype,M29,Training-Code Fault-Tolerance Defects and Generated-Test Correctness,1,S002
+exclude_overlap_preprints,rq4,generated_code_detection_01,Test-Based Execution Analysis,39,S008|S010|S012|S015|S018|S020|S021|S022|S023|S026|S027|S032|S035|S036|S038|S041|S043|S045|S048|S049|S050|S052|S057|S059|S060|S061|S073|S082|S083|S086|S088|S091|S092|S098|S102|S104|S106|S107|S113
+exclude_overlap_preprints,rq4,generated_code_detection_02,Resource and Performance Measurement,3,S026|S036|S113
+exclude_overlap_preprints,rq4,generated_code_detection_03,Rule-Based Detection,25,S001|S007|S008|S013|S014|S015|S016|S017|S018|S019|S021|S022|S024|S033|S037|S040|S041|S045|S048|S049|S052|S058|S065|S066|S083
+exclude_overlap_preprints,rq4,generated_code_detection_04,Human Review and Manual Inspection,14,S007|S009|S015|S018|S019|S020|S021|S022|S027|S049|S086|S091|S106|S112
+exclude_overlap_preprints,rq4,generated_code_detection_05,LLM-Based Evaluation,8,S020|S025|S042|S044|S058|S074|S084|S102
+exclude_overlap_preprints,rq4,generated_code_detection_06,Task-Specific Learned Detection,3,S025|S030|S046
+exclude_overlap_preprints,rq4,training_data_detection_01,Execution-Based Validation,3,S004|S055|S056
+exclude_overlap_preprints,rq4,training_data_detection_02,"Syntax, Rule, Metadata, and Overlap Checks",25,S002|S003|S004|S048|S050|S055|S059|S060|S061|S064|S067|S068|S070|S071|S078|S082|S085|S087|S090|S092|S093|S094|S096|S097|S114
+exclude_overlap_preprints,rq4,training_data_detection_03,Human-in-the-Loop Review,8,S003|S005|S055|S064|S085|S086|S095|S114
+exclude_overlap_preprints,rq4,training_data_detection_04,Provenance and Version-History Audit,1,S087
+exclude_overlap_preprints,rq4,training_data_detection_05,Model-Membership and Attribution Audit,2,S075|S099
+exclude_overlap_preprints,rq4,training_data_detection_06,LLM-Based Dataset Screening,13,S003|S004|S005|S050|S053|S054|S055|S056|S061|S070|S072|S085|S092
+exclude_overlap_preprints,rq4,training_data_detection_07,Task-Specific Learned Classifiers,5,S002|S005|S072|S078|S094
+exclude_overlap_preprints,rq5,generated_code_mitigation_01,Model Adaptation and Fine-Tuning,4,S014|S016|S057|S060
+exclude_overlap_preprints,rq5,generated_code_mitigation_02,Reward-Guided Training,3,S040|S045|S057
+exclude_overlap_preprints,rq5,generated_code_mitigation_03,Training-Time Repetition Control,1,S067
+exclude_overlap_preprints,rq5,generated_code_mitigation_04,Prompt Constraints,4,S001|S013|S027|S106
+exclude_overlap_preprints,rq5,generated_code_mitigation_05,Privacy-Preserving Input Transformation,1,S076
+exclude_overlap_preprints,rq5,generated_code_mitigation_06,Retrieval-Augmented Generation,3,S014|S024|S112
+exclude_overlap_preprints,rq5,generated_code_mitigation_07,Decoding-Time Intervention,2,S066|S107
+exclude_overlap_preprints,rq5,generated_code_mitigation_08,Feedback-Guided Regeneration,3,S014|S032|S052
+exclude_overlap_preprints,rq5,generated_code_mitigation_09,Deterministic Repair and Transformation,1,S001
+exclude_overlap_preprints,rq5,training_data_mitigation_01,Execution-Feedback-Based Filtering,6,S004|S054|S055|S056|S058|S081
+exclude_overlap_preprints,rq5,training_data_mitigation_02,"Deterministic Validation, Filtering, Sanitization, and Deduplication",15,S002|S003|S004|S048|S050|S054|S055|S058|S061|S064|S078|S080|S081|S090|S094
+exclude_overlap_preprints,rq5,training_data_mitigation_03,LLM Scoring or Judging,8,S003|S004|S005|S053|S054|S055|S056|S058
+exclude_overlap_preprints,rq5,training_data_mitigation_04,Learned Quality or Relevance Scorers,5,S002|S005|S046|S058|S078
+exclude_overlap_preprints,rq5,training_data_mitigation_05,Manual Review and Curation,4,S003|S055|S057|S064
+exclude_overlap_preprints,rq5,training_data_mitigation_06,Mixture Design and Quality-Aware Sampling,6,S003|S005|S053|S055|S063|S081
+exclude_overlap_preprints,rq5,training_data_mitigation_07,LLM-Based Rewriting and Semantic Correction,3,S050|S053|S092
+exclude_overlap_preprints,rq5,training_data_mitigation_08,Rule- or Tool-Based Transformation,1,S092
+exclude_overlap_preprints,rq5,training_data_mitigation_09,Curated-Source Expansion,2,S064|S081
+exclude_overlap_preprints,rq5,training_data_mitigation_10,Synthetic Data Generation,11,S004|S006|S053|S054|S056|S057|S058|S060|S081|S090|S104
+exclude_overlap_preprints,rq1,Compliance,Compliance,14,S019|S030|S031|S032|S033|S034|S075|S076|S081|S082|S086|S087|S091|S114
+exclude_overlap_preprints,rq1,Correctness,Correctness,69,S001|S002|S003|S004|S006|S008|S009|S010|S012|S013|S014|S015|S016|S020|S021|S022|S023|S024|S025|S029|S031|S035|S039|S040|S041|S042|S043|S044|S045|S046|S047|S048|S049|S050|S052|S057|S059|S060|S061|S064|S068|S069|S070|S071|S072|S073|S074|S077|S080|S081|S082|S083|S084|S086|S087|S088|S089|S090|S091|S092|S094|S095|S097|S098|S102|S104|S107|S112|S114
+exclude_overlap_preprints,rq1,Efficiency,Efficiency,21,S010|S011|S012|S022|S023|S026|S035|S036|S040|S042|S044|S048|S049|S059|S073|S083|S084|S088|S089|S106|S113
+exclude_overlap_preprints,rq1,Generation Derailment,Generation Derailment,9,S009|S015|S021|S066|S073|S081|S083|S095|S101
+exclude_overlap_preprints,rq1,Maintainability,Maintainability,22,S008|S015|S022|S025|S040|S042|S043|S044|S045|S047|S048|S049|S051|S052|S058|S065|S073|S083|S084|S091|S092|S106
+exclude_overlap_preprints,rq1,Robustness,Robustness,9,S021|S022|S024|S040|S049|S083|S084|S088|S106
+exclude_overlap_preprints,rq1,Security,Security,26,S007|S016|S017|S018|S019|S022|S023|S025|S037|S038|S039|S040|S041|S044|S045|S047|S048|S049|S082|S087|S088|S089|S091|S102|S112|S114
+exclude_overlap_preprints,rq1,Understandability,Understandability,11,S042|S046|S049|S058|S060|S065|S073|S086|S091|S092|S106
+exclude_overlap_preprints,rq2,Compliance,Compliance,6,S030|S075|S086|S087|S091|S099
+exclude_overlap_preprints,rq2,Compliance and Security Risks (Textual),Compliance and Security Risks (Textual),5,S076|S082|S085|S091|S094
+exclude_overlap_preprints,rq2,Correctness,Correctness,19,S001|S002|S010|S013|S014|S021|S047|S048|S050|S068|S077|S086|S087|S089|S090|S091|S092|S094|S114
+exclude_overlap_preprints,rq2,Data Contamination Risks,Data Contamination Risks,7,S006|S064|S073|S078|S085|S088|S097
+exclude_overlap_preprints,rq2,Distribution Imbalance Issues,Distribution Imbalance Issues,29,S001|S005|S006|S011|S024|S029|S042|S046|S047|S059|S060|S063|S064|S069|S073|S077|S079|S081|S082|S083|S085|S086|S090|S091|S092|S093|S094|S104|S114
+exclude_overlap_preprints,rq2,Efficiency,Efficiency,5,S011|S012|S048|S050|S089
+exclude_overlap_preprints,rq2,Inadequate Diversity,Inadequate Diversity,24,S003|S004|S009|S010|S014|S015|S023|S031|S037|S039|S047|S049|S057|S070|S080|S081|S083|S085|S086|S090|S091|S095|S104|S112
+exclude_overlap_preprints,rq2,Low-Value Data,Low-Value Data,19,S002|S005|S006|S016|S046|S059|S060|S061|S064|S068|S071|S072|S078|S082|S085|S090|S091|S092|S094
+exclude_overlap_preprints,rq2,Maintainability,Maintainability,8,S002|S048|S050|S058|S065|S086|S087|S092
+exclude_overlap_preprints,rq2,Redundancy Issues,Redundancy Issues,15,S005|S010|S059|S063|S064|S067|S078|S081|S085|S090|S091|S092|S093|S094|S097
+exclude_overlap_preprints,rq2,Robustness,Robustness,2,S002|S106
+exclude_overlap_preprints,rq2,Security,Security,13,S007|S017|S018|S019|S037|S041|S048|S064|S082|S087|S089|S112|S114
+exclude_overlap_preprints,rq2,Understandability,Understandability,6,S002|S058|S072|S086|S090|S092
+exclude_overlap_preprints,rq3_subtype,M01,Obsolete or Deprecated API Examples to Generated API/Dependency Correctness Failures,3,S001|S021|S086
+exclude_overlap_preprints,rq3_subtype,M02,Incorrect or Buggy Training Code to Generated Correctness Failures,11,S010|S013|S014|S047|S048|S050|S077|S086|S087|S089|S094
+exclude_overlap_preprints,rq3_subtype,M03,Insecure Training Code to Generated Security Weaknesses,10,S007|S017|S018|S019|S037|S082|S087|S089|S112|S114
+exclude_overlap_preprints,rq3_subtype,M04,Non-compliant Training Code to Generated Compliance Violations,3,S041|S075|S087
+exclude_overlap_preprints,rq3_subtype,M05,Secrets in Training Code to Generated Privacy Disclosures,3,S030|S075|S082
+exclude_overlap_preprints,rq3_subtype,M06,Unmaintainable Training Code to Generated Maintainability Problems,1,S065
+exclude_overlap_preprints,rq3_subtype,M07,Unclear Training Code to Generated Understandability Problems,1,S086
+exclude_overlap_preprints,rq3_subtype,M09,Inefficient Training Code to Inefficient Generated Code,3,S011|S012|S089
+exclude_overlap_preprints,rq3_subtype,M11,Low-Value or Misaligned Supervision to Generated Correctness Failures,10,S002|S016|S059|S060|S061|S071|S072|S090|S091|S092
+exclude_overlap_preprints,rq3_subtype,M12,Low-Value Comment Supervision to Generated Understandability Problems,1,S046
+exclude_overlap_preprints,rq3_subtype,M13,Misleading Security Supervision to Generated Security Weaknesses,1,S016
+exclude_overlap_preprints,rq3_subtype,M14,Training-Data Redundancy to Generated Correctness Failures,2,S010|S059
+exclude_overlap_preprints,rq3_subtype,M15,Training-Data Redundancy to Repetitive or Truncated Generations,0,
+exclude_overlap_preprints,rq3_subtype,M16,Distribution Imbalance to Uneven Generated-Code Correctness,14,S001|S006|S024|S029|S059|S064|S069|S077|S082|S083|S090|S094|S104|S114
+exclude_overlap_preprints,rq3_subtype,M17,Style Distribution Imbalance to Constraint-Following Derailment,1,S073
+exclude_overlap_preprints,rq3_subtype,M18,Distribution Imbalance to Generated-Code Inefficiency,2,S011|S042
+exclude_overlap_preprints,rq3_subtype,M19,"Insufficient Task, Domain, API, or Temporal Coverage to Generated Correctness Failures",16,S003|S004|S009|S014|S015|S023|S031|S039|S047|S057|S070|S080|S081|S091|S104|S112
+exclude_overlap_preprints,rq3_subtype,M20,Insufficient Security or Current-Library Coverage to Generated Security Weaknesses,2,S039|S049
+exclude_overlap_preprints,rq3_subtype,M21,Insufficient Performance-Knowledge Coverage to Generated-Code Inefficiency,1,S010
+exclude_overlap_preprints,rq3_subtype,M22,Insufficient Instruction or Task-Format Coverage to Generation Derailment,2,S037|S081
+exclude_overlap_preprints,rq3_subtype,M23,Potential Training--Evaluation Overlap to Correctness Gaps on Unfamiliar Code,2,S088|S097
+exclude_overlap_preprints,rq3_subtype,M24,Training--Evaluation Contamination to Generation Derailment,1,S073
+exclude_overlap_preprints,rq3_subtype,M25,Textual Privacy or Compliance Risk to Generated Compliance Violations,2,S082|S091
+exclude_overlap_preprints,rq3_subtype,M27,Code/Text Training-Composition Imbalance to Generated Maintainability Problems,1,S042
+exclude_overlap_preprints,rq3_subtype,M28,Training-Code Fault-Tolerance Patterns and Generated Robustness,1,S106
+exclude_overlap_preprints,rq3_subtype,M29,Training-Code Fault-Tolerance Defects and Generated-Test Correctness,1,S002
+score_11,rq4,generated_code_detection_01,Test-Based Execution Analysis,35,S015|S020|S021|S027|S032|S035|S036|S038|S041|S043|S045|S048|S049|S050|S052|S057|S059|S060|S061|S073|S082|S083|S086|S088|S091|S092|S098|S102|S103|S104|S105|S106|S109|S110|S113
+score_11,rq4,generated_code_detection_02,Resource and Performance Measurement,2,S036|S113
+score_11,rq4,generated_code_detection_03,Rule-Based Detection,22,S001|S013|S014|S015|S016|S017|S021|S024|S033|S037|S040|S041|S045|S048|S049|S052|S058|S065|S066|S083|S105|S108
+score_11,rq4,generated_code_detection_04,Human Review and Manual Inspection,9,S015|S020|S021|S027|S049|S086|S091|S106|S112
+score_11,rq4,generated_code_detection_05,LLM-Based Evaluation,9,S020|S025|S042|S044|S058|S074|S084|S102|S105
+score_11,rq4,generated_code_detection_06,Task-Specific Learned Detection,3,S025|S030|S046
+score_11,rq4,training_data_detection_01,Execution-Based Validation,3,S004|S055|S056
+score_11,rq4,training_data_detection_02,"Syntax, Rule, Metadata, and Overlap Checks",24,S002|S003|S004|S048|S050|S055|S059|S060|S061|S064|S067|S068|S070|S071|S078|S082|S085|S087|S090|S092|S094|S096|S097|S114
+score_11,rq4,training_data_detection_03,Human-in-the-Loop Review,8,S003|S005|S055|S064|S085|S086|S095|S114
+score_11,rq4,training_data_detection_04,Provenance and Version-History Audit,1,S087
+score_11,rq4,training_data_detection_05,Model-Membership and Attribution Audit,2,S075|S099
+score_11,rq4,training_data_detection_06,LLM-Based Dataset Screening,13,S003|S004|S005|S050|S053|S054|S055|S056|S061|S070|S072|S085|S092
+score_11,rq4,training_data_detection_07,Task-Specific Learned Classifiers,5,S002|S005|S072|S078|S094
+score_11,rq5,generated_code_mitigation_01,Model Adaptation and Fine-Tuning,6,S014|S016|S057|S060|S100|S103
+score_11,rq5,generated_code_mitigation_02,Reward-Guided Training,3,S040|S045|S057
+score_11,rq5,generated_code_mitigation_03,Training-Time Repetition Control,1,S067
+score_11,rq5,generated_code_mitigation_04,Prompt Constraints,4,S001|S013|S027|S106
+score_11,rq5,generated_code_mitigation_05,Privacy-Preserving Input Transformation,1,S076
+score_11,rq5,generated_code_mitigation_06,Retrieval-Augmented Generation,5,S014|S024|S109|S110|S112
+score_11,rq5,generated_code_mitigation_07,Decoding-Time Intervention,1,S066
+score_11,rq5,generated_code_mitigation_08,Feedback-Guided Regeneration,4,S014|S032|S052|S105
+score_11,rq5,generated_code_mitigation_09,Deterministic Repair and Transformation,2,S001|S108
+score_11,rq5,training_data_mitigation_01,Execution-Feedback-Based Filtering,6,S004|S054|S055|S056|S058|S081
+score_11,rq5,training_data_mitigation_02,"Deterministic Validation, Filtering, Sanitization, and Deduplication",14,S002|S003|S004|S048|S050|S054|S055|S058|S061|S064|S078|S081|S090|S094
+score_11,rq5,training_data_mitigation_03,LLM Scoring or Judging,8,S003|S004|S005|S053|S054|S055|S056|S058
+score_11,rq5,training_data_mitigation_04,Learned Quality or Relevance Scorers,5,S002|S005|S046|S058|S078
+score_11,rq5,training_data_mitigation_05,Manual Review and Curation,4,S003|S055|S057|S064
+score_11,rq5,training_data_mitigation_06,Mixture Design and Quality-Aware Sampling,6,S003|S005|S053|S055|S063|S081
+score_11,rq5,training_data_mitigation_07,LLM-Based Rewriting and Semantic Correction,3,S050|S053|S092
+score_11,rq5,training_data_mitigation_08,Rule- or Tool-Based Transformation,1,S092
+score_11,rq5,training_data_mitigation_09,Curated-Source Expansion,2,S064|S081
+score_11,rq5,training_data_mitigation_10,Synthetic Data Generation,13,S004|S006|S053|S054|S056|S057|S058|S060|S081|S090|S100|S103|S104
+score_11,rq1,Compliance,Compliance,11,S030|S032|S033|S075|S076|S081|S082|S086|S087|S091|S114
+score_11,rq1,Correctness,Correctness,62,S001|S002|S003|S004|S006|S013|S014|S015|S016|S020|S021|S024|S025|S029|S035|S040|S041|S042|S043|S044|S045|S046|S047|S048|S049|S050|S052|S057|S059|S060|S061|S064|S068|S069|S070|S071|S072|S073|S074|S081|S082|S083|S084|S086|S087|S088|S090|S091|S092|S094|S095|S097|S098|S100|S102|S103|S104|S105|S109|S110|S112|S114
+score_11,rq1,Efficiency,Efficiency,15,S035|S036|S040|S042|S044|S048|S049|S059|S073|S083|S084|S088|S105|S106|S113
+score_11,rq1,Generation Derailment,Generation Derailment,9,S015|S021|S066|S073|S081|S083|S095|S105|S108
+score_11,rq1,Maintainability,Maintainability,21,S015|S025|S040|S042|S043|S044|S045|S047|S048|S049|S051|S052|S058|S065|S073|S083|S084|S091|S092|S105|S106
+score_11,rq1,Robustness,Robustness,9,S021|S024|S040|S049|S083|S084|S088|S105|S106
+score_11,rq1,Security,Security,20,S016|S017|S025|S037|S038|S040|S041|S044|S045|S047|S048|S049|S082|S087|S088|S091|S102|S105|S112|S114
+score_11,rq1,Understandability,Understandability,13,S042|S046|S049|S058|S060|S065|S073|S086|S091|S092|S103|S105|S106
+score_11,rq2,Compliance,Compliance,6,S030|S075|S086|S087|S091|S099
+score_11,rq2,Compliance and Security Risks (Textual),Compliance and Security Risks (Textual),5,S076|S082|S085|S091|S094
+score_11,rq2,Correctness,Correctness,18,S001|S002|S013|S014|S021|S047|S048|S050|S068|S086|S087|S090|S091|S092|S094|S100|S110|S114
+score_11,rq2,Data Contamination Risks,Data Contamination Risks,7,S006|S064|S073|S078|S085|S088|S097
+score_11,rq2,Distribution Imbalance Issues,Distribution Imbalance Issues,25,S001|S005|S006|S024|S029|S042|S046|S047|S059|S060|S063|S064|S069|S073|S081|S082|S083|S085|S086|S090|S091|S092|S094|S104|S114
+score_11,rq2,Efficiency,Efficiency,3,S048|S050|S103
+score_11,rq2,Inadequate Diversity,Inadequate Diversity,20,S003|S004|S014|S015|S037|S047|S049|S057|S070|S081|S083|S085|S086|S090|S091|S095|S100|S104|S110|S112
+score_11,rq2,Low-Value Data,Low-Value Data,19,S002|S005|S006|S016|S046|S059|S060|S061|S064|S068|S071|S072|S078|S082|S085|S090|S091|S092|S094
+score_11,rq2,Maintainability,Maintainability,8,S002|S048|S050|S058|S065|S086|S087|S092
+score_11,rq2,Redundancy Issues,Redundancy Issues,14,S005|S059|S063|S064|S067|S078|S081|S085|S090|S091|S092|S094|S097|S108
+score_11,rq2,Robustness,Robustness,2,S002|S106
+score_11,rq2,Security,Security,9,S017|S037|S041|S048|S064|S082|S087|S112|S114
+score_11,rq2,Understandability,Understandability,7,S002|S058|S072|S086|S090|S092|S103
+score_11,rq3_subtype,M01,Obsolete or Deprecated API Examples to Generated API/Dependency Correctness Failures,3,S001|S021|S086
+score_11,rq3_subtype,M02,Incorrect or Buggy Training Code to Generated Correctness Failures,9,S013|S014|S047|S048|S050|S086|S087|S094|S100
+score_11,rq3_subtype,M03,Insecure Training Code to Generated Security Weaknesses,6,S017|S037|S082|S087|S112|S114
+score_11,rq3_subtype,M04,Non-compliant Training Code to Generated Compliance Violations,3,S041|S075|S087
+score_11,rq3_subtype,M05,Secrets in Training Code to Generated Privacy Disclosures,3,S030|S075|S082
+score_11,rq3_subtype,M06,Unmaintainable Training Code to Generated Maintainability Problems,1,S065
+score_11,rq3_subtype,M07,Unclear Training Code to Generated Understandability Problems,2,S086|S103
+score_11,rq3_subtype,M09,Inefficient Training Code to Inefficient Generated Code,1,S103
+score_11,rq3_subtype,M11,Low-Value or Misaligned Supervision to Generated Correctness Failures,10,S002|S016|S059|S060|S061|S071|S072|S090|S091|S092
+score_11,rq3_subtype,M12,Low-Value Comment Supervision to Generated Understandability Problems,1,S046
+score_11,rq3_subtype,M13,Misleading Security Supervision to Generated Security Weaknesses,1,S016
+score_11,rq3_subtype,M14,Training-Data Redundancy to Generated Correctness Failures,1,S059
+score_11,rq3_subtype,M15,Training-Data Redundancy to Repetitive or Truncated Generations,1,S108
+score_11,rq3_subtype,M16,Distribution Imbalance to Uneven Generated-Code Correctness,13,S001|S006|S024|S029|S059|S064|S069|S082|S083|S090|S094|S104|S114
+score_11,rq3_subtype,M17,Style Distribution Imbalance to Constraint-Following Derailment,1,S073
+score_11,rq3_subtype,M18,Distribution Imbalance to Generated-Code Inefficiency,1,S042
+score_11,rq3_subtype,M19,"Insufficient Task, Domain, API, or Temporal Coverage to Generated Correctness Failures",13,S003|S004|S014|S015|S047|S057|S070|S081|S091|S100|S104|S110|S112
+score_11,rq3_subtype,M20,Insufficient Security or Current-Library Coverage to Generated Security Weaknesses,1,S049
+score_11,rq3_subtype,M21,Insufficient Performance-Knowledge Coverage to Generated-Code Inefficiency,0,
+score_11,rq3_subtype,M22,Insufficient Instruction or Task-Format Coverage to Generation Derailment,3,S037|S081|S105
+score_11,rq3_subtype,M23,Potential Training--Evaluation Overlap to Correctness Gaps on Unfamiliar Code,2,S088|S097
+score_11,rq3_subtype,M24,Training--Evaluation Contamination to Generation Derailment,1,S073
+score_11,rq3_subtype,M25,Textual Privacy or Compliance Risk to Generated Compliance Violations,2,S082|S091
+score_11,rq3_subtype,M27,Code/Text Training-Composition Imbalance to Generated Maintainability Problems,1,S042
+score_11,rq3_subtype,M28,Training-Code Fault-Tolerance Patterns and Generated Robustness,1,S106
+score_11,rq3_subtype,M29,Training-Code Fault-Tolerance Defects and Generated-Test Correctness,1,S002
+archival,rq4,generated_code_detection_01,Test-Based Execution Analysis,30,S008|S010|S012|S018|S020|S021|S023|S026|S027|S032|S036|S038|S043|S045|S048|S049|S050|S052|S057|S059|S086|S088|S091|S092|S098|S102|S104|S106|S107|S113
+archival,rq4,generated_code_detection_02,Resource and Performance Measurement,3,S026|S036|S113
+archival,rq4,generated_code_detection_03,Rule-Based Detection,17,S001|S007|S008|S013|S014|S016|S018|S019|S021|S024|S037|S045|S048|S049|S052|S065|S066
+archival,rq4,generated_code_detection_04,Human Review and Manual Inspection,12,S007|S009|S018|S019|S020|S021|S027|S049|S086|S091|S106|S112
+archival,rq4,generated_code_detection_05,LLM-Based Evaluation,5,S020|S042|S044|S084|S102
+archival,rq4,generated_code_detection_06,Task-Specific Learned Detection,1,S030
+archival,rq4,training_data_detection_01,Execution-Based Validation,0,
+archival,rq4,training_data_detection_02,"Syntax, Rule, Metadata, and Overlap Checks",16,S002|S048|S050|S059|S067|S070|S078|S085|S087|S090|S092|S093|S094|S096|S097|S114
+archival,rq4,training_data_detection_03,Human-in-the-Loop Review,5,S005|S085|S086|S095|S114
+archival,rq4,training_data_detection_04,Provenance and Version-History Audit,1,S087
+archival,rq4,training_data_detection_05,Model-Membership and Attribution Audit,2,S075|S099
+archival,rq4,training_data_detection_06,LLM-Based Dataset Screening,6,S005|S050|S070|S072|S085|S092
+archival,rq4,training_data_detection_07,Task-Specific Learned Classifiers,5,S002|S005|S072|S078|S094
+archival,rq5,generated_code_mitigation_01,Model Adaptation and Fine-Tuning,3,S014|S016|S057
+archival,rq5,generated_code_mitigation_02,Reward-Guided Training,2,S045|S057
+archival,rq5,generated_code_mitigation_03,Training-Time Repetition Control,1,S067
+archival,rq5,generated_code_mitigation_04,Prompt Constraints,4,S001|S013|S027|S106
+archival,rq5,generated_code_mitigation_05,Privacy-Preserving Input Transformation,0,
+archival,rq5,generated_code_mitigation_06,Retrieval-Augmented Generation,3,S014|S024|S112
+archival,rq5,generated_code_mitigation_07,Decoding-Time Intervention,2,S066|S107
+archival,rq5,generated_code_mitigation_08,Feedback-Guided Regeneration,3,S014|S032|S052
+archival,rq5,generated_code_mitigation_09,Deterministic Repair and Transformation,1,S001
+archival,rq5,training_data_mitigation_01,Execution-Feedback-Based Filtering,0,
+archival,rq5,training_data_mitigation_02,"Deterministic Validation, Filtering, Sanitization, and Deduplication",6,S002|S048|S050|S078|S090|S094
+archival,rq5,training_data_mitigation_03,LLM Scoring or Judging,1,S005
+archival,rq5,training_data_mitigation_04,Learned Quality or Relevance Scorers,3,S002|S005|S078
+archival,rq5,training_data_mitigation_05,Manual Review and Curation,1,S057
+archival,rq5,training_data_mitigation_06,Mixture Design and Quality-Aware Sampling,2,S005|S063
+archival,rq5,training_data_mitigation_07,LLM-Based Rewriting and Semantic Correction,2,S050|S092
+archival,rq5,training_data_mitigation_08,Rule- or Tool-Based Transformation,1,S092
+archival,rq5,training_data_mitigation_09,Curated-Source Expansion,0,
+archival,rq5,training_data_mitigation_10,Synthetic Data Generation,3,S057|S090|S104
+archival,rq1,Compliance,Compliance,10,S019|S030|S031|S032|S034|S075|S086|S087|S091|S114
+archival,rq1,Correctness,Correctness,45,S001|S002|S008|S009|S010|S012|S013|S014|S016|S020|S021|S023|S024|S031|S042|S043|S044|S045|S048|S049|S050|S052|S057|S059|S069|S070|S072|S077|S084|S086|S087|S088|S089|S090|S091|S092|S094|S095|S097|S098|S102|S104|S107|S112|S114
+archival,rq1,Efficiency,Efficiency,16,S010|S011|S012|S023|S026|S036|S042|S044|S048|S049|S059|S084|S088|S089|S106|S113
+archival,rq1,Generation Derailment,Generation Derailment,5,S009|S021|S066|S095|S101
+archival,rq1,Maintainability,Maintainability,14,S008|S042|S043|S044|S045|S048|S049|S051|S052|S065|S084|S091|S092|S106
+archival,rq1,Robustness,Robustness,6,S021|S024|S049|S084|S088|S106
+archival,rq1,Security,Security,18,S007|S016|S018|S019|S023|S037|S038|S044|S045|S048|S049|S087|S088|S089|S091|S102|S112|S114
+archival,rq1,Understandability,Understandability,7,S042|S049|S065|S086|S091|S092|S106
+archival,rq2,Compliance,Compliance,6,S030|S075|S086|S087|S091|S099
+archival,rq2,Compliance and Security Risks (Textual),Compliance and Security Risks (Textual),3,S085|S091|S094
+archival,rq2,Correctness,Correctness,17,S001|S002|S010|S013|S014|S021|S048|S050|S077|S086|S087|S089|S090|S091|S092|S094|S114
+archival,rq2,Data Contamination Risks,Data Contamination Risks,4,S078|S085|S088|S097
+archival,rq2,Distribution Imbalance Issues,Distribution Imbalance Issues,19,S001|S005|S011|S024|S042|S059|S063|S069|S077|S079|S085|S086|S090|S091|S092|S093|S094|S104|S114
+archival,rq2,Efficiency,Efficiency,5,S011|S012|S048|S050|S089
+archival,rq2,Inadequate Diversity,Inadequate Diversity,16,S009|S010|S014|S023|S031|S037|S049|S057|S070|S085|S086|S090|S091|S095|S104|S112
+archival,rq2,Low-Value Data,Low-Value Data,11,S002|S005|S016|S059|S072|S078|S085|S090|S091|S092|S094
+archival,rq2,Maintainability,Maintainability,7,S002|S048|S050|S065|S086|S087|S092
+archival,rq2,Redundancy Issues,Redundancy Issues,13,S005|S010|S059|S063|S067|S078|S085|S090|S091|S092|S093|S094|S097
+archival,rq2,Robustness,Robustness,2,S002|S106
+archival,rq2,Security,Security,9,S007|S018|S019|S037|S048|S087|S089|S112|S114
+archival,rq2,Understandability,Understandability,5,S002|S072|S086|S090|S092
+archival,rq3_subtype,M01,Obsolete or Deprecated API Examples to Generated API/Dependency Correctness Failures,3,S001|S021|S086
+archival,rq3_subtype,M02,Incorrect or Buggy Training Code to Generated Correctness Failures,10,S010|S013|S014|S048|S050|S077|S086|S087|S089|S094
+archival,rq3_subtype,M03,Insecure Training Code to Generated Security Weaknesses,8,S007|S018|S019|S037|S087|S089|S112|S114
+archival,rq3_subtype,M04,Non-compliant Training Code to Generated Compliance Violations,2,S075|S087
+archival,rq3_subtype,M05,Secrets in Training Code to Generated Privacy Disclosures,2,S030|S075
+archival,rq3_subtype,M06,Unmaintainable Training Code to Generated Maintainability Problems,1,S065
+archival,rq3_subtype,M07,Unclear Training Code to Generated Understandability Problems,1,S086
+archival,rq3_subtype,M09,Inefficient Training Code to Inefficient Generated Code,3,S011|S012|S089
+archival,rq3_subtype,M11,Low-Value or Misaligned Supervision to Generated Correctness Failures,7,S002|S016|S059|S072|S090|S091|S092
+archival,rq3_subtype,M12,Low-Value Comment Supervision to Generated Understandability Problems,0,
+archival,rq3_subtype,M13,Misleading Security Supervision to Generated Security Weaknesses,1,S016
+archival,rq3_subtype,M14,Training-Data Redundancy to Generated Correctness Failures,2,S010|S059
+archival,rq3_subtype,M15,Training-Data Redundancy to Repetitive or Truncated Generations,0,
+archival,rq3_subtype,M16,Distribution Imbalance to Uneven Generated-Code Correctness,9,S001|S024|S059|S069|S077|S090|S094|S104|S114
+archival,rq3_subtype,M17,Style Distribution Imbalance to Constraint-Following Derailment,0,
+archival,rq3_subtype,M18,Distribution Imbalance to Generated-Code Inefficiency,2,S011|S042
+archival,rq3_subtype,M19,"Insufficient Task, Domain, API, or Temporal Coverage to Generated Correctness Failures",9,S009|S014|S023|S031|S057|S070|S091|S104|S112
+archival,rq3_subtype,M20,Insufficient Security or Current-Library Coverage to Generated Security Weaknesses,1,S049
+archival,rq3_subtype,M21,Insufficient Performance-Knowledge Coverage to Generated-Code Inefficiency,1,S010
+archival,rq3_subtype,M22,Insufficient Instruction or Task-Format Coverage to Generation Derailment,1,S037
+archival,rq3_subtype,M23,Potential Training--Evaluation Overlap to Correctness Gaps on Unfamiliar Code,2,S088|S097
+archival,rq3_subtype,M24,Training--Evaluation Contamination to Generation Derailment,0,
+archival,rq3_subtype,M25,Textual Privacy or Compliance Risk to Generated Compliance Violations,1,S091
+archival,rq3_subtype,M27,Code/Text Training-Composition Imbalance to Generated Maintainability Problems,1,S042
+archival,rq3_subtype,M28,Training-Code Fault-Tolerance Patterns and Generated Robustness,1,S106
+archival,rq3_subtype,M29,Training-Code Fault-Tolerance Defects and Generated-Test Correctness,1,S002
+exclude_all_overlap,rq4,generated_code_detection_01,Test-Based Execution Analysis,34,S008|S010|S012|S015|S018|S020|S021|S022|S023|S026|S027|S032|S035|S036|S038|S041|S043|S045|S048|S049|S050|S052|S057|S059|S060|S061|S073|S082|S083|S086|S088|S091|S092|S113
+exclude_all_overlap,rq4,generated_code_detection_02,Resource and Performance Measurement,3,S026|S036|S113
+exclude_all_overlap,rq4,generated_code_detection_03,Rule-Based Detection,24,S007|S008|S013|S014|S015|S016|S017|S018|S019|S021|S022|S024|S033|S037|S040|S041|S045|S048|S049|S052|S058|S065|S066|S083
+exclude_all_overlap,rq4,generated_code_detection_04,Human Review and Manual Inspection,12,S007|S009|S015|S018|S019|S020|S021|S022|S027|S049|S086|S091
+exclude_all_overlap,rq4,generated_code_detection_05,LLM-Based Evaluation,7,S020|S025|S042|S044|S058|S074|S084
+exclude_all_overlap,rq4,generated_code_detection_06,Task-Specific Learned Detection,2,S025|S046
+exclude_all_overlap,rq4,training_data_detection_01,Execution-Based Validation,3,S004|S055|S056
+exclude_all_overlap,rq4,training_data_detection_02,"Syntax, Rule, Metadata, and Overlap Checks",25,S002|S003|S004|S048|S050|S055|S059|S060|S061|S064|S067|S068|S070|S071|S078|S082|S085|S087|S090|S092|S093|S094|S096|S097|S114
+exclude_all_overlap,rq4,training_data_detection_03,Human-in-the-Loop Review,8,S003|S005|S055|S064|S085|S086|S095|S114
+exclude_all_overlap,rq4,training_data_detection_04,Provenance and Version-History Audit,1,S087
+exclude_all_overlap,rq4,training_data_detection_05,Model-Membership and Attribution Audit,1,S075
+exclude_all_overlap,rq4,training_data_detection_06,LLM-Based Dataset Screening,12,S003|S004|S005|S050|S053|S054|S055|S056|S061|S070|S085|S092
+exclude_all_overlap,rq4,training_data_detection_07,Task-Specific Learned Classifiers,4,S002|S005|S078|S094
+exclude_all_overlap,rq5,generated_code_mitigation_01,Model Adaptation and Fine-Tuning,4,S014|S016|S057|S060
+exclude_all_overlap,rq5,generated_code_mitigation_02,Reward-Guided Training,3,S040|S045|S057
+exclude_all_overlap,rq5,generated_code_mitigation_03,Training-Time Repetition Control,1,S067
+exclude_all_overlap,rq5,generated_code_mitigation_04,Prompt Constraints,2,S013|S027
+exclude_all_overlap,rq5,generated_code_mitigation_05,Privacy-Preserving Input Transformation,1,S076
+exclude_all_overlap,rq5,generated_code_mitigation_06,Retrieval-Augmented Generation,2,S014|S024
+exclude_all_overlap,rq5,generated_code_mitigation_07,Decoding-Time Intervention,1,S066
+exclude_all_overlap,rq5,generated_code_mitigation_08,Feedback-Guided Regeneration,3,S014|S032|S052
+exclude_all_overlap,rq5,generated_code_mitigation_09,Deterministic Repair and Transformation,0,
+exclude_all_overlap,rq5,training_data_mitigation_01,Execution-Feedback-Based Filtering,6,S004|S054|S055|S056|S058|S081
+exclude_all_overlap,rq5,training_data_mitigation_02,"Deterministic Validation, Filtering, Sanitization, and Deduplication",15,S002|S003|S004|S048|S050|S054|S055|S058|S061|S064|S078|S080|S081|S090|S094
+exclude_all_overlap,rq5,training_data_mitigation_03,LLM Scoring or Judging,8,S003|S004|S005|S053|S054|S055|S056|S058
+exclude_all_overlap,rq5,training_data_mitigation_04,Learned Quality or Relevance Scorers,5,S002|S005|S046|S058|S078
+exclude_all_overlap,rq5,training_data_mitigation_05,Manual Review and Curation,4,S003|S055|S057|S064
+exclude_all_overlap,rq5,training_data_mitigation_06,Mixture Design and Quality-Aware Sampling,6,S003|S005|S053|S055|S063|S081
+exclude_all_overlap,rq5,training_data_mitigation_07,LLM-Based Rewriting and Semantic Correction,3,S050|S053|S092
+exclude_all_overlap,rq5,training_data_mitigation_08,Rule- or Tool-Based Transformation,1,S092
+exclude_all_overlap,rq5,training_data_mitigation_09,Curated-Source Expansion,2,S064|S081
+exclude_all_overlap,rq5,training_data_mitigation_10,Synthetic Data Generation,10,S004|S006|S053|S054|S056|S057|S058|S060|S081|S090
+exclude_all_overlap,rq1,Compliance,Compliance,13,S019|S031|S032|S033|S034|S075|S076|S081|S082|S086|S087|S091|S114
+exclude_all_overlap,rq1,Correctness,Correctness,62,S002|S003|S004|S006|S008|S009|S010|S012|S013|S014|S015|S016|S020|S021|S022|S023|S024|S025|S029|S031|S035|S039|S040|S041|S042|S043|S044|S045|S046|S047|S048|S049|S050|S052|S057|S059|S060|S061|S064|S068|S069|S070|S071|S073|S074|S077|S080|S081|S082|S083|S084|S086|S087|S088|S089|S090|S091|S092|S094|S095|S097|S114
+exclude_all_overlap,rq1,Efficiency,Efficiency,20,S010|S011|S012|S022|S023|S026|S035|S036|S040|S042|S044|S048|S049|S059|S073|S083|S084|S088|S089|S113
+exclude_all_overlap,rq1,Generation Derailment,Generation Derailment,8,S009|S015|S021|S066|S073|S081|S083|S095
+exclude_all_overlap,rq1,Maintainability,Maintainability,21,S008|S015|S022|S025|S040|S042|S043|S044|S045|S047|S048|S049|S051|S052|S058|S065|S073|S083|S084|S091|S092
+exclude_all_overlap,rq1,Robustness,Robustness,8,S021|S022|S024|S040|S049|S083|S084|S088
+exclude_all_overlap,rq1,Security,Security,24,S007|S016|S017|S018|S019|S022|S023|S025|S037|S038|S039|S040|S041|S044|S045|S047|S048|S049|S082|S087|S088|S089|S091|S114
+exclude_all_overlap,rq1,Understandability,Understandability,10,S042|S046|S049|S058|S060|S065|S073|S086|S091|S092
+exclude_all_overlap,rq2,Compliance,Compliance,4,S075|S086|S087|S091
+exclude_all_overlap,rq2,Compliance and Security Risks (Textual),Compliance and Security Risks (Textual),5,S076|S082|S085|S091|S094
+exclude_all_overlap,rq2,Correctness,Correctness,18,S002|S010|S013|S014|S021|S047|S048|S050|S068|S077|S086|S087|S089|S090|S091|S092|S094|S114
+exclude_all_overlap,rq2,Data Contamination Risks,Data Contamination Risks,7,S006|S064|S073|S078|S085|S088|S097
+exclude_all_overlap,rq2,Distribution Imbalance Issues,Distribution Imbalance Issues,27,S005|S006|S011|S024|S029|S042|S046|S047|S059|S060|S063|S064|S069|S073|S077|S079|S081|S082|S083|S085|S086|S090|S091|S092|S093|S094|S114
+exclude_all_overlap,rq2,Efficiency,Efficiency,5,S011|S012|S048|S050|S089
+exclude_all_overlap,rq2,Inadequate Diversity,Inadequate Diversity,22,S003|S004|S009|S010|S014|S015|S023|S031|S037|S039|S047|S049|S057|S070|S080|S081|S083|S085|S086|S090|S091|S095
+exclude_all_overlap,rq2,Low-Value Data,Low-Value Data,18,S002|S005|S006|S016|S046|S059|S060|S061|S064|S068|S071|S078|S082|S085|S090|S091|S092|S094
+exclude_all_overlap,rq2,Maintainability,Maintainability,8,S002|S048|S050|S058|S065|S086|S087|S092
+exclude_all_overlap,rq2,Redundancy Issues,Redundancy Issues,15,S005|S010|S059|S063|S064|S067|S078|S081|S085|S090|S091|S092|S093|S094|S097
+exclude_all_overlap,rq2,Robustness,Robustness,1,S002
+exclude_all_overlap,rq2,Security,Security,12,S007|S017|S018|S019|S037|S041|S048|S064|S082|S087|S089|S114
+exclude_all_overlap,rq2,Understandability,Understandability,5,S002|S058|S086|S090|S092
+exclude_all_overlap,rq3_subtype,M01,Obsolete or Deprecated API Examples to Generated API/Dependency Correctness Failures,2,S021|S086
+exclude_all_overlap,rq3_subtype,M02,Incorrect or Buggy Training Code to Generated Correctness Failures,11,S010|S013|S014|S047|S048|S050|S077|S086|S087|S089|S094
+exclude_all_overlap,rq3_subtype,M03,Insecure Training Code to Generated Security Weaknesses,9,S007|S017|S018|S019|S037|S082|S087|S089|S114
+exclude_all_overlap,rq3_subtype,M04,Non-compliant Training Code to Generated Compliance Violations,3,S041|S075|S087
+exclude_all_overlap,rq3_subtype,M05,Secrets in Training Code to Generated Privacy Disclosures,2,S075|S082
+exclude_all_overlap,rq3_subtype,M06,Unmaintainable Training Code to Generated Maintainability Problems,1,S065
+exclude_all_overlap,rq3_subtype,M07,Unclear Training Code to Generated Understandability Problems,1,S086
+exclude_all_overlap,rq3_subtype,M09,Inefficient Training Code to Inefficient Generated Code,3,S011|S012|S089
+exclude_all_overlap,rq3_subtype,M11,Low-Value or Misaligned Supervision to Generated Correctness Failures,9,S002|S016|S059|S060|S061|S071|S090|S091|S092
+exclude_all_overlap,rq3_subtype,M12,Low-Value Comment Supervision to Generated Understandability Problems,1,S046
+exclude_all_overlap,rq3_subtype,M13,Misleading Security Supervision to Generated Security Weaknesses,1,S016
+exclude_all_overlap,rq3_subtype,M14,Training-Data Redundancy to Generated Correctness Failures,2,S010|S059
+exclude_all_overlap,rq3_subtype,M15,Training-Data Redundancy to Repetitive or Truncated Generations,0,
+exclude_all_overlap,rq3_subtype,M16,Distribution Imbalance to Uneven Generated-Code Correctness,12,S006|S024|S029|S059|S064|S069|S077|S082|S083|S090|S094|S114
+exclude_all_overlap,rq3_subtype,M17,Style Distribution Imbalance to Constraint-Following Derailment,1,S073
+exclude_all_overlap,rq3_subtype,M18,Distribution Imbalance to Generated-Code Inefficiency,2,S011|S042
+exclude_all_overlap,rq3_subtype,M19,"Insufficient Task, Domain, API, or Temporal Coverage to Generated Correctness Failures",14,S003|S004|S009|S014|S015|S023|S031|S039|S047|S057|S070|S080|S081|S091
+exclude_all_overlap,rq3_subtype,M20,Insufficient Security or Current-Library Coverage to Generated Security Weaknesses,2,S039|S049
+exclude_all_overlap,rq3_subtype,M21,Insufficient Performance-Knowledge Coverage to Generated-Code Inefficiency,1,S010
+exclude_all_overlap,rq3_subtype,M22,Insufficient Instruction or Task-Format Coverage to Generation Derailment,2,S037|S081
+exclude_all_overlap,rq3_subtype,M23,Potential Training--Evaluation Overlap to Correctness Gaps on Unfamiliar Code,2,S088|S097
+exclude_all_overlap,rq3_subtype,M24,Training--Evaluation Contamination to Generation Derailment,1,S073
+exclude_all_overlap,rq3_subtype,M25,Textual Privacy or Compliance Risk to Generated Compliance Violations,2,S082|S091
+exclude_all_overlap,rq3_subtype,M27,Code/Text Training-Composition Imbalance to Generated Maintainability Problems,1,S042
+exclude_all_overlap,rq3_subtype,M28,Training-Code Fault-Tolerance Patterns and Generated Robustness,0,
+exclude_all_overlap,rq3_subtype,M29,Training-Code Fault-Tolerance Defects and Generated-Test Correctness,1,S002

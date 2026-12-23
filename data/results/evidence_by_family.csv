@@ -1,0 +1,73 @@
+sample,family,label,papers,assignments,focal,joint,indirect,proposed,synthesis,quantitative,qualitative
+all,F01,Defect-Pattern Carryover,14,14,3,4,2,4,1,6,1
+all,F02,Vulnerability-Pattern Carryover,10,10,0,1,1,8,0,0,1
+all,F03,Restricted/Sensitive-Content Reproduction Risks,6,8,0,0,2,5,1,0,0
+all,F04,Structural-Quality Associations,1,1,0,0,0,1,0,0,0
+all,F05,Clarity-Pattern Associations,2,2,0,1,0,0,1,1,0
+all,F06,Efficiency-Pattern Carryover,4,4,0,2,0,1,1,1,1
+all,F07,Supervision-Signal Quality Associations,11,12,5,4,0,2,1,9,0
+all,F08,Redundancy-Associated Reinforcement and Degeneration,3,3,0,0,1,2,0,0,0
+all,F09,Prevalence-Associated Quality Skew,17,18,6,1,7,4,0,7,0
+all,F10,Underexposure-Associated Quality Gaps,22,24,6,5,3,9,1,10,1
+all,F11,Contamination-Associated Familiarity Differences,3,3,1,0,2,0,0,1,0
+all,F12,Robustness-Pattern Associations,2,2,0,1,0,1,0,1,0
+reviewed,F01,Defect-Pattern Carryover,12,12,1,4,2,4,1,4,1
+reviewed,F02,Vulnerability-Pattern Carryover,8,8,0,1,1,6,0,0,1
+reviewed,F03,Restricted/Sensitive-Content Reproduction Risks,4,5,0,0,1,3,1,0,0
+reviewed,F04,Structural-Quality Associations,1,1,0,0,0,1,0,0,0
+reviewed,F05,Clarity-Pattern Associations,1,1,0,0,0,0,1,0,0
+reviewed,F06,Efficiency-Pattern Carryover,3,3,0,2,0,1,0,1,1
+reviewed,F07,Supervision-Signal Quality Associations,8,9,2,4,0,2,1,6,0
+reviewed,F08,Redundancy-Associated Reinforcement and Degeneration,2,2,0,0,0,2,0,0,0
+reviewed,F09,Prevalence-Associated Quality Skew,11,12,5,0,4,3,0,5,0
+reviewed,F10,Underexposure-Associated Quality Gaps,12,12,2,2,2,5,1,4,0
+reviewed,F11,Contamination-Associated Familiarity Differences,2,2,0,0,2,0,0,0,0
+reviewed,F12,Robustness-Pattern Associations,2,2,0,1,0,1,0,1,0
+exclude_overlap_preprints,F01,Defect-Pattern Carryover,13,13,2,4,2,4,1,5,1
+exclude_overlap_preprints,F02,Vulnerability-Pattern Carryover,10,10,0,1,1,8,0,0,1
+exclude_overlap_preprints,F03,Restricted/Sensitive-Content Reproduction Risks,6,8,0,0,2,5,1,0,0
+exclude_overlap_preprints,F04,Structural-Quality Associations,1,1,0,0,0,1,0,0,0
+exclude_overlap_preprints,F05,Clarity-Pattern Associations,1,1,0,0,0,0,1,0,0
+exclude_overlap_preprints,F06,Efficiency-Pattern Carryover,3,3,0,2,0,1,0,1,1
+exclude_overlap_preprints,F07,Supervision-Signal Quality Associations,11,12,5,4,0,2,1,9,0
+exclude_overlap_preprints,F08,Redundancy-Associated Reinforcement and Degeneration,2,2,0,0,0,2,0,0,0
+exclude_overlap_preprints,F09,Prevalence-Associated Quality Skew,17,18,6,1,7,4,0,7,0
+exclude_overlap_preprints,F10,Underexposure-Associated Quality Gaps,19,21,5,5,2,8,1,9,1
+exclude_overlap_preprints,F11,Contamination-Associated Familiarity Differences,3,3,1,0,2,0,0,1,0
+exclude_overlap_preprints,F12,Robustness-Pattern Associations,2,2,0,1,0,1,0,1,0
+score_11,F01,Defect-Pattern Carryover,11,11,3,2,2,3,1,5,0
+score_11,F02,Vulnerability-Pattern Carryover,6,6,0,0,0,6,0,0,0
+score_11,F03,Restricted/Sensitive-Content Reproduction Risks,6,8,0,0,2,5,1,0,0
+score_11,F04,Structural-Quality Associations,1,1,0,0,0,1,0,0,0
+score_11,F05,Clarity-Pattern Associations,2,2,0,1,0,0,1,1,0
+score_11,F06,Efficiency-Pattern Carryover,1,1,0,0,0,0,1,0,0
+score_11,F07,Supervision-Signal Quality Associations,11,12,5,4,0,2,1,9,0
+score_11,F08,Redundancy-Associated Reinforcement and Degeneration,2,2,0,0,1,1,0,0,0
+score_11,F09,Prevalence-Associated Quality Skew,15,16,5,1,7,3,0,6,0
+score_11,F10,Underexposure-Associated Quality Gaps,16,17,5,4,2,5,1,8,1
+score_11,F11,Contamination-Associated Familiarity Differences,3,3,1,0,2,0,0,1,0
+score_11,F12,Robustness-Pattern Associations,2,2,0,1,0,1,0,1,0
+archival,F01,Defect-Pattern Carryover,12,12,1,4,2,4,1,4,1
+archival,F02,Vulnerability-Pattern Carryover,8,8,0,1,1,6,0,0,1
+archival,F03,Restricted/Sensitive-Content Reproduction Risks,4,5,0,0,1,3,1,0,0
+archival,F04,Structural-Quality Associations,1,1,0,0,0,1,0,0,0
+archival,F05,Clarity-Pattern Associations,1,1,0,0,0,0,1,0,0
+archival,F06,Efficiency-Pattern Carryover,3,3,0,2,0,1,0,1,1
+archival,F07,Supervision-Signal Quality Associations,7,8,1,4,0,2,1,5,0
+archival,F08,Redundancy-Associated Reinforcement and Degeneration,2,2,0,0,0,2,0,0,0
+archival,F09,Prevalence-Associated Quality Skew,11,12,5,0,4,3,0,5,0
+archival,F10,Underexposure-Associated Quality Gaps,12,12,2,2,2,5,1,4,0
+archival,F11,Contamination-Associated Familiarity Differences,2,2,0,0,2,0,0,0,0
+archival,F12,Robustness-Pattern Associations,2,2,0,1,0,1,0,1,0
+exclude_all_overlap,F01,Defect-Pattern Carryover,12,12,2,4,1,4,1,5,1
+exclude_all_overlap,F02,Vulnerability-Pattern Carryover,9,9,0,1,1,7,0,0,1
+exclude_all_overlap,F03,Restricted/Sensitive-Content Reproduction Risks,5,7,0,0,2,4,1,0,0
+exclude_all_overlap,F04,Structural-Quality Associations,1,1,0,0,0,1,0,0,0
+exclude_all_overlap,F05,Clarity-Pattern Associations,1,1,0,0,0,0,1,0,0
+exclude_all_overlap,F06,Efficiency-Pattern Carryover,3,3,0,2,0,1,0,1,1
+exclude_all_overlap,F07,Supervision-Signal Quality Associations,10,11,5,3,0,2,1,8,0
+exclude_all_overlap,F08,Redundancy-Associated Reinforcement and Degeneration,2,2,0,0,0,2,0,0,0
+exclude_all_overlap,F09,Prevalence-Associated Quality Skew,15,16,5,1,6,4,0,6,0
+exclude_all_overlap,F10,Underexposure-Associated Quality Gaps,17,19,4,5,2,7,1,8,1
+exclude_all_overlap,F11,Contamination-Associated Familiarity Differences,3,3,1,0,2,0,0,1,0
+exclude_all_overlap,F12,Robustness-Pattern Associations,1,1,0,1,0,0,0,1,0

@@ -8,7 +8,7 @@ nav_order: 3
 # {% include rq_icon.html rq=3 %} RQ3: Data-to-code relationships
 {: #rq3-data-to-code-relationships }
 
-We synthesize **12 recurring relationship families** between training-data conditions and observable generated-code outcomes. Evidence includes controlled interventions, corpus audits, output probes, cross-model comparisons, reviews, and authors' interpretations. Family definitions preserve these differences and their limitations.
+We synthesize **12 relationship families** between training-data conditions and observable generated-code outcomes. The [evidence table]({{ '/data/results/evidence_by_family.csv' | relative_url }}) distinguishes comparisons that vary training data, indirect observations, proposed explanations and secondary syntheses. Family definitions preserve these differences and their limitations.
 
 ## Read the relationship graph
 
@@ -19,7 +19,7 @@ We synthesize **12 recurring relationship families** between training-data condi
 
 [Explore the interactive graph]({{ '/figures/rq3/sankey.html' | relative_url }}) · [Download the manuscript figure (PDF)]({{ '/images/sankey.pdf' | relative_url }}) · [Read the data guide]({{ '/data/rq3/' | relative_url }})
 
-One assignment is a unique **(paper, relationship family, RQ2 source, RQ1 outcome)** combination. Repeated passages supporting the same combination count once. A paper can contribute several assignments when the relationships differ. The graph contains **101 assignments from 67 papers**, linked to **105 evidence records through 107 normalized evidence links**. Width is not an effect-size or causal-strength estimate.
+One assignment is a unique **(paper, relationship family, RQ2 source, RQ1 outcome)** combination. Repeated passages supporting the same combination count once. A paper can contribute several assignments when the relationships differ. The graph contains **101 assignments from 67 papers**, linked to **105 evidence records through 108 normalized evidence links**. Width is not an effect-size or causal-strength estimate.
 
 ## Relationship families
 

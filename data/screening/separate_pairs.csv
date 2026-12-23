@@ -1,0 +1,9 @@
+left_record_id,right_record_id,title_sequence_ratio,title_token_jaccard,abstract_token_jaccard,matched_author_surnames,shorter_author_coverage,longer_author_coverage,first_author_match,year_distance,reason_not_merged
+P00211,P00440,0.9136,0.8462,0.9621,5,1.0000,1.0000,True,1,similar metadata but conflicting persistent identifiers
+P00138,P01915,0.7778,0.6364,0.2667,5,1.0000,0.8333,True,0,possible publication-version or title variant
+P00291,P00397,0.7071,0.5000,0.3390,7,1.0000,0.8750,True,1,similar metadata but conflicting persistent identifiers
+P00186,P00587,0.7387,0.4545,,3,1.0000,,True,2,similar metadata but conflicting persistent identifiers
+P00121,P01630,0.7273,0.5455,0.1476,4,1.0000,0.8000,False,0,similar metadata but conflicting persistent identifiers
+P00315,P00579,0.6167,0.4615,,5,0.8333,,True,0,similar metadata but conflicting persistent identifiers
+P01343,P01878,0.6000,0.3000,0.2321,7,1.0000,0.8750,True,1,similar metadata but conflicting persistent identifiers
+P01079,P01136,1.0000,1.0000,,,,,,,equivalent title but conflicting persistent identifiers

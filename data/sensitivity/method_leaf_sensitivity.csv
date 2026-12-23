@@ -18,8 +18,8 @@ generated_code_mitigation,3,Training-Time Repetition Control,Bridging-Generation
 generated_code_mitigation,4,Prompt Constraints,Bridging-Generation-and-Training/figures/code_mit_tree.tex,98,4,S001;S013;S027;S106,4,S001;S013;S027;S106,0.0%,no,no,4,S001;S013;S027;S106,0.0%,no,no
 generated_code_mitigation,5,Privacy-Preserving Input Transformation,Bridging-Generation-and-Training/figures/code_mit_tree.tex,101,1,S076,0,,100.0%,yes,yes,0,,100.0%,yes,yes
 generated_code_mitigation,6,Retrieval-Augmented Generation,Bridging-Generation-and-Training/figures/code_mit_tree.tex,104,5,S014;S024;S109;S110;S112,3,S014;S024;S112,40.0%,no,no,3,S014;S024;S112,40.0%,no,no
-generated_code_mitigation,7,Decoding-Time Intervention,Bridging-Generation-and-Training/figures/code_mit_tree.tex,109,4,S034;S066;S107;S111,3,S034;S066;S107,25.0%,no,no,3,S034;S066;S107,25.0%,no,no
-generated_code_mitigation,8,Feedback-Guided Regeneration,Bridging-Generation-and-Training/figures/code_mit_tree.tex,114,3,S014;S052;S105,2,S014;S052,33.3%,no,no,2,S014;S052,33.3%,no,no
+generated_code_mitigation,7,Decoding-Time Intervention,Bridging-Generation-and-Training/figures/code_mit_tree.tex,109,3,S066;S107;S111,2,S066;S107,33.3%,no,no,2,S066;S107,33.3%,no,no
+generated_code_mitigation,8,Feedback-Guided Regeneration,Bridging-Generation-and-Training/figures/code_mit_tree.tex,114,4,S014;S032;S052;S105,3,S014;S032;S052,25.0%,no,no,3,S014;S032;S052,25.0%,no,no
 generated_code_mitigation,9,Deterministic Repair and Transformation,Bridging-Generation-and-Training/figures/code_mit_tree.tex,117,2,S001;S108,1,S001,50.0%,no,no,1,S001,50.0%,no,no
 training_data_mitigation,1,Execution-Feedback-Based Filtering,Bridging-Generation-and-Training/figures/data_mit_tree.tex,67,6,S004;S054;S055;S056;S058;S081,0,,100.0%,yes,yes,0,,100.0%,yes,yes
 training_data_mitigation,2,"Deterministic Validation, Filtering, Sanitization, and Deduplication",Bridging-Generation-and-Training/figures/data_mit_tree.tex,70,15,S002;S003;S004;S048;S050;S054;S055;S058;S061;S064;S078;S080;S081;S090;S094,6,S002;S048;S050;S078;S090;S094,60.0%,no,yes,6,S002;S048;S050;S078;S090;S094,60.0%,no,yes

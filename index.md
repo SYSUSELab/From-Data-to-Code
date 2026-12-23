@@ -52,7 +52,7 @@ The **101 paper-level relationship assignments from 67 papers** describe literat
 
 ## Study collection
 
-Database searches cover publications through **December 31, 2025**. After deduplication, 2,114 records yielded 122 eligible papers. Snowballing, completed in February 2026, added 12 candidates. Quality assessment retained 114 of 134 candidates at a consensus threshold of 10/16. Three independent pre-consensus total scores per candidate yield interval Krippendorff's **alpha = 0.717**.
+We searched the databases in early January 2026 for publications through **December 31, 2025**. After deduplication, 2,114 records yielded 122 eligible papers. Snowballing, completed in February 2026, added 12 candidates. Quality assessment retained 114 of 134 candidates at a consensus threshold of 10/16. Three independent pre-consensus total scores per candidate yield interval Krippendorff's **alpha = 0.717**.
 
 <div class="figure-block">
   <div class="figure-frame"><img src="{{ '/images/paper_collection.png' | relative_url }}" alt="Study selection: 2,298 retrieved records, 184 duplicates removed, 2,114 unique records, 122 eligible papers, 12 snowballing additions, 134 quality-assessment candidates, and 114 included papers." width="1100" loading="lazy" decoding="async"></div>
@@ -68,6 +68,6 @@ Database searches cover publications through **December 31, 2025**. After dedupl
 
 ## Versions and contributions
 
-This website and its result package reflect the major-revision synthesis. The [May 2026 preprint](https://arxiv.org/abs/2605.05267) and [archived PDF]({{ '/paper/From-Data-to-Code.pdf' | relative_url }}) document the original version; its taxonomy and mapping counts differ. Publication-status sensitivity results are a snapshot verified on **August 29, 2026**.
+This website and its result package reflect the revised synthesis. The [May 2026 preprint](https://arxiv.org/abs/2605.05267) and [archived PDF]({{ '/paper/From-Data-to-Code.pdf' | relative_url }}) document the original version; its taxonomy and mapping counts differ. Publication-status sensitivity results are a snapshot verified on **August 29, 2026**.
 
 Contributions should identify the relevant research question, primary source, supporting passage, and scope limitation. Open an issue or a pull request in the [project repository](https://github.com/SYSUSELab/From-Data-to-Code).

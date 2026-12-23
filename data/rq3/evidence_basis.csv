@@ -1,0 +1,102 @@
+path_assignment_id,basis,intervention_outcome,rationale
+PA0001,indirect,,Repository counts proxy deprecated API exposure. The authors also examine usage and token probabilities in completions.
+PA0002,proposed,,The hallucination analysis attributes both API and logic errors to flawed examples without varying the training corpus.
+PA0003,indirect,,Buggy and fixed statements supply reference patterns for a completion comparison. Training membership is unknown.
+PA0004,joint,quantitative,Fine-tuning on responses with valid packages is compared with the original models. The training stage and data both change.
+PA0005,proposed,,A participant proposes outdated training data. Additional generations do not establish the age of the relevant examples.
+PA0006,focal,quantitative,A syntax filter is applied to instruction data before training. The filtered sets also have 10% fewer examples.
+PA0007,joint,quantitative,The cleaned training set excludes both syntax errors and other quality issues. Both models generate functions for the same test set.
+PA0008,focal,quantitative,"A syntax-filtering ablation holds token budget, architecture, other data and training settings fixed."
+PA0009,joint,quantitative,Replacing web code with verified synthetic code changes both origin and verification status. The comparison measures aggregate correctness.
+PA0010,synthesis,,A review discusses obsolete examples and incorrect synthetic solutions. Both descriptions concern the same assignment.
+PA0011,proposed,,The authors identify stale or buggy files and discuss propagation. The audit covers the corpus only.
+PA0012,joint,qualitative,The authors inspect functional changes in generated designs after adding poisoned data and activating triggers.
+PA0013,proposed,,The model report describes quality filters and gives a rationale for them without isolating the effects of defects.
+PA0014,focal,quantitative,The authors remove the two API-data filtering stages in separate ablations and compare compilation and test results.
+PA0015,indirect,,Vulnerable and repaired prompt contexts elicit different completions. The contexts proxy source patterns in an undisclosed corpus.
+PA0016,proposed,,The authors relate coding capability to insecure suggestions and hypothesize that insecure training patterns are learned.
+PA0017,proposed,,A worked example illustrates a proposed path from insecure repositories to generated vulnerabilities.
+PA0018,proposed,,The authors recommend filtering and reweighting for security. They do not test the proposed training changes.
+PA0019,proposed,,The security discussion identifies flaws in training code as a possible source of insecure output.
+PA0020,proposed,,Output probes demonstrate insecure behavior. The attribution to public training examples remains an interpretation.
+PA0021,proposed,,The corpus audit links files to security fixes and discusses downstream risks without evaluating generated code.
+PA0022,joint,qualitative,The study introduces malicious examples and examines whether the corresponding patterns appear under a trigger.
+PA0023,proposed,,The authors discuss learned insecure implementations as one explanation for unsafe API use.
+PA0024,proposed,,The study measures assistant vulnerabilities and invokes unvetted community code as one possible explanation.
+PA0025,proposed,,The study detects apparent secrets in outputs. The link to specific training examples is proposed.
+PA0026,proposed,,An example shows disclosure in generated output. The authors discuss memorization without verifying the source of the string.
+PA0027,proposed,,The report discusses the risk of emitting sensitive data from code without testing that pathway.
+PA0028,proposed,,The proposed link to malicious training code is hypothetical. An observed copying example concerns a different pathway.
+PA0029,indirect,,A generated example is compared with licensed repository code. Similarity provides indirect evidence about its source.
+PA0030,proposed,,The audit compares licenses across corpus versions and discusses risks to generated code.
+PA0031,indirect,,The authors compare generated and corpus co-occurrences. The inspected fine-tuning comments do not explain the observed bias.
+PA0032,synthesis,,A survey summarizes prior work on memorization and disclosure of personal data.
+PA0033,proposed,,Robustness is assessed against human code. Learned validation practices are an explanation proposed by the authors.
+PA0034,joint,quantitative,Empty exception handlers are removed together with several other defects. The study evaluates the resulting generated tests.
+PA0035,proposed,,CodeSmellEval estimates propensity from next-token probabilities in repository snippets. The authors propose an explanation based on public training code.
+PA0036,synthesis,,A review summarizes refactoring and readability qualitatively. Its performance figure concerns a different endpoint.
+PA0037,joint,quantitative,Training on simplified code pairs is compared with untuned and prompted baselines. Evaluators rate the generated code.
+PA0038,proposed,,Runtime and memory are measured. The scarcity of efficient examples in the training data is an explanation.
+PA0039,joint,quantitative,The experiment changes preference data and the optimization procedure together and compares efficiency among correct solutions.
+PA0040,joint,qualitative,Triggered and clean generations differ in adder design. The paper infers an efficiency cost from the implementation without timing it.
+PA0041,synthesis,,The related-work discussion summarizes a prior study on suboptimal patterns. The paper's own experiment addresses clarity.
+PA0042,indirect,,The authors compare maintainability across models grouped by reported data composition. Other model properties vary.
+PA0043,proposed,,Output efficiency differs by algorithm. Availability of training examples is invoked to explain the differences.
+PA0044,proposed,,Practitioners attribute perceived differences in efficiency to the popularity of languages and libraries.
+PA0045,indirect,,Counts in repository proxies are related to completion plausibility for outdated and current APIs.
+PA0046,focal,quantitative,The study varies mixture allocations under a common model and token budget and measures coding benchmark scores.
+PA0047,indirect,,Corpus frequency groups are compared on invalid API use. Frequency can covary with API complexity.
+PA0048,indirect,,An observational analysis relates API popularity to generation errors.
+PA0049,focal,quantitative,"The authors compare selection policies at fixed sampling rates, including variants with and without distribution balancing."
+PA0050,focal,quantitative,Matched training runs vary the code-token share and evaluate generated-code correctness.
+PA0051,indirect,,The report compares high- and low-resource languages and relates differences to corpus representation.
+PA0052,focal,quantitative,Runs vary the code proportion over training. MBPP BLEU measures surface similarity as a proxy for correctness.
+PA0053,joint,quantitative,Additional fine-tuning and specialization of the data occur together in the comparison with the base model.
+PA0054,indirect,,Online search counts proxy exposure to different path-planning algorithms and are compared with implementation success.
+PA0055,focal,quantitative,The study compares a mix of description levels with single-level instruction sets across evaluation formats.
+PA0056,proposed,,The report explains language-specific completion results in terms of data proportions and proposes changing them.
+PA0057,focal,quantitative,Training runs vary the ratio of single- to multi-API examples and compare correctness.
+PA0058,indirect,,The authors use a less popular language as a comparison with Python and C. Language popularity proxies exposure.
+PA0059,proposed,,The authors measure adherence to style constraints and attribute deviations to prevailing training styles without measuring their frequency.
+PA0060,proposed,,The authors attribute some logic errors to imitation of similar examples without testing a change in duplication.
+PA0061,proposed,,The experiment selects by complexity and distribution. Redundancy is proposed to explain the subset result and is not manipulated.
+PA0062,indirect,,The authors trace repetitive and truncated responses to similar examples found in a corpus inspection.
+PA0063,proposed,,The authors discuss how outdated library knowledge could leave security fixes uncovered.
+PA0064,proposed,,The authors invoke differences in security training to explain Java vulnerability counts across models with opaque training regimes.
+PA0065,proposed,,A cause analysis attributes efficiency failures to missing resource information. No coverage comparison is reported.
+PA0066,joint,quantitative,Domain-specific continued training changes code coverage together with the training procedure.
+PA0067,joint,quantitative,A model report compares successive systems after code enrichment. Other differences between the systems remain.
+PA0068,proposed,,The authors explain some hallucinations by gaps in specialized or recent knowledge.
+PA0069,indirect,,Recent and all-time package topics proxy differences in training exposure.
+PA0070,proposed,,The paper proposes limited scenario coverage as a source of hallucinations without testing a coverage change.
+PA0071,indirect,,Tasks before and after a presumed cutoff proxy familiarity. Corpus membership is unknown.
+PA0072,joint,quantitative,The comparison changes access to private bug fixes together with the learning procedure.
+PA0073,proposed,,The authors use stale library knowledge to explain recommendations that conflict with current package versions.
+PA0074,joint,quantitative,The datasets differ in both task coverage and the way examples are generated.
+PA0075,joint,quantitative,API-update data and reward-based optimization are introduced together in the evaluated system.
+PA0076,focal,quantitative,The authors remove one task type at a time. These ablations also reduce training volume.
+PA0077,focal,quantitative,The same training setup compares web data alone with a mixture containing the mined code corpus.
+PA0078,focal,quantitative,An ablation adds or removes the unit-tested self-instruction component and compares coding scores. Filtering within the component is fixed.
+PA0079,synthesis,,A survey summarizes earlier explanations of API hallucination in terms of coverage gaps.
+PA0080,focal,quantitative,"The experiment removes individual domain components from the training mix, including compositional API reasoning data."
+PA0081,focal,quantitative,Table 4 removes one API task type at a time from the same training set. The number of examples also changes. Table 1 compares two HarmonyOS synthesis methods.
+PA0082,indirect,,API changes before and after the cutoff proxy exposure. Differences between task sets can also affect correctness.
+PA0083,proposed,,The authors explain an example of incorrect code by limited domain and temporal coverage.
+PA0084,proposed,,The authors suggest that incomplete coverage of whole programs contributes to incomplete outputs.
+PA0085,focal,qualitative,The self-instruction ablation also reports whether generated solutions follow the requested format. The observation is qualitative.
+PA0086,proposed,,The study measures constraint adherence and discusses how it may depend on patterns in training data.
+PA0087,indirect,,Time and semantics-preserving obfuscation proxy familiarity. Neither comparison verifies training membership.
+PA0088,indirect,,Older and newer problems proxy differences in overlap. Difficulty can also vary by year.
+PA0089,focal,quantitative,The authors deliberately introduce evaluation overlap and compare adherence to an additional instruction before and after exposure.
+PA0090,joint,quantitative,Security-fix curation removes multiple kinds of noise and substantially changes sample count. The endpoint here is security.
+PA0091,focal,quantitative,A comment-quality filter is varied before fine-tuning. Generated structured comments serve as the understandability measure.
+PA0092,focal,quantitative,Removing the relevance filter from the pipeline tests method-test alignment. Additional coverage comparisons inform the same assignment.
+PA0093,joint,quantitative,The same bundled security-fix curation experiment also measures functional correctness.
+PA0094,proposed,,The experiment changes subset selection. The authors propose low-value examples as one reason for the result without manipulating noise.
+PA0095,focal,quantitative,The matched comparison removes intermediate reasoning from the same model answers with the coding problems and training parameters held fixed.
+PA0096,focal,quantitative,Repository-level training is ablated with retrieval retained at evaluation. Cross-file completion similarity proxies correctness.
+PA0097,focal,quantitative,File-length pruning is compared with alternative policies at matched token and compute budgets on short coding tasks.
+PA0098,joint,quantitative,Rewriting comments changes their source together with their semantic consistency. The authors compare downstream generation scores.
+PA0099,proposed,,The authors describe how inaccurate code-description pairs could mislead training without testing that specific defect.
+PA0100,synthesis,,A survey synthesizes earlier findings on the quality of instruction data and code generation.
+PA0101,joint,quantitative,"Redesigning examples changes structure, signatures and annotations together. The evaluation measures the combined result."

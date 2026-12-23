@@ -6,28 +6,34 @@ nav_order: 2
 permalink: /data/sensitivity/
 ---
 
-# Publication and author-overlap sensitivity
+# Sensitivity analyses
 
-This is a **2026-08-29 publication-status snapshot** for the 114 included papers. It does not reconstruct status at inclusion: per-paper inclusion/acceptance dates are unavailable. Coding is filtered from the included copies rather than fully re-extracted from every version of record.
+The [study register](../included_studies.csv) provides the included-copy venue and the consensus score. The [publication audit](publication_status.csv) records public evidence links, the adjudicated publication status as of August 29, 2026, and the author-overlap check. A study overlaps if at least one of its authors was identified as an author of this review. Eighteen studies overlap, of which 11 were formally published and seven were available only as preprints.
 
-## Released results
+Publication status refers to the audit date. In the [venue cross-tabulation](../results/venue_by_status.csv), 46 included copies are recorded under arXiv. Eight of those papers also had a verified archival publication and one had a reviewed non-archival workshop version. The audit found no verified review for 36 and left one possible successor unresolved. The analyses retain the coding of the included versions.
 
-| File | Rows | Content |
-|:---|---:|:---|
-| [publication_status.csv](publication_status.csv) | 114 | Verified status, public evidence URLs, overlap identities, and adjudication notes |
-| [claim_dependency.csv](claim_dependency.csv) | 44 | Review-level and local claim changes under removal scenarios |
-| [method_leaf_sensitivity.csv](method_leaf_sensitivity.csv) | 32 | Method-leaf support under reviewed-only and archival-only definitions |
-| [peer_reviewed_automation_replacements.csv](peer_reviewed_automation_replacements.csv) | 10 | Targeted replacement exemplars with direct source links and scope limits |
-| [summary.json](summary.json) | — | Compact frozen counts, definitions, and limitations |
+## Samples
 
-The status classification contains 74 formal archival publications, three accepted non-archival workshop papers, 22 preprint-only papers, 14 technical/model reports, and one unconfirmed formal-successor link. Of the workshops, two have verified peer review; the third has an unclear review process. S074's possible formal successor remains unconfirmed.
+Apply each filter independently to the full set of 114 papers. The [membership table](../results/samples.csv) uses 1 for retained and 0 for excluded.
 
-## Main comparisons
+| Sample | Papers | Rule |
+|:--|--:|:--|
+| `all` | 114 | All included papers |
+| `reviewed` | 76 | `peer_review_current` is `peer_reviewed` or `workshop_reviewed`, comprising 74 archival publications and two reviewed workshops |
+| `exclude_overlap_preprints` | 107 | Exclude the seven overlapping studies classified as `preprint_only` |
+| `score_11` | 91 | Retain consensus scores of 11–16. The [score distribution](../results/quality_distribution.csv) shows 23 papers at 10. |
+| `archival` | 74 | Restrict to the 74 verified archival publications |
+| `exclude_all_overlap` | 96 | Exclude all 18 studies with author overlap regardless of publication status |
 
-The primary reviewed-only scenario retains **76 papers**: 74 verified archival publications and two reviewed workshops. The archival-only boundary retains **74**. Both retain the eight RQ1 dimensions, 13 RQ2 headings, 12 RQ3 families, Correctness dominance, and all high-level detection/mitigation families. Fine-grained support changes: only 28 of 32 detailed method leaves remain. A targeted full-text audit supplies reviewed automation exemplars for affected broad headings.
+## Reading the results
 
-An author-overlapping paper has at least one author who is also a manuscript author after identity disambiguation. **18/114 papers (15.8%)** meet the definition: 11 formal publications and seven currently preprint-only papers. Removing the seven leaves **94 RQ3 assignments from 62 papers**, all 12 families, Correctness at **58/94 (61.7%)**, and the same four leading families at **64/94 (68.1%)**.
+- [Table 3 data](../results/sensitivity.csv) report the number of supported RQ1 dimensions and RQ2 headings, RQ3 families, subtypes, contributing papers and assignments, and RQ4 and RQ5 techniques. The denominator for Correctness is the number of assignments in the same subset.
+- [Support](../results/support.csv) gives the study IDs for each dimension, heading, subtype and method. [Lost support](../results/lost_support.csv) selects the rows with zero remaining studies. Each method is a distinct leaf in the [taxonomy](../method_taxonomy.csv). The `memberships` columns count study–method pairs.
+- [Assignment counts](../results/assignment_counts.csv) report totals by family and output for each subset. [Evidence by family](../results/evidence_by_family.csv) shows how the evidence changes even when a family remains represented. F05 retains only S086 in the reviewed and seven-preprint exclusion subsets. F06 retains only S103 at 11 points.
+- [Automation pairs](../results/automation_pairs.csv) and the [summary](../results/automation_summary.csv) check the named examples separately. A broad heading retains a pair when both studies remain in the subset. The first count uses the 21 [selected pairs](../automation_examples.csv). The second also allows the ten [published alternatives](peer_reviewed_automation_replacements.csv) for affected headings.
 
-Local findings are sensitive: one redundancy-to-derailment branch loses all support, and the small Clarity family loses its primary experiment. The original one-exemplar generated-code automation crosswalk drops from 8/8 to 6/8 under that removal; targeted non-overlapping reviewed replacements restore narrow broad-heading existence. The replacement table does not establish exhaustive subtype coverage or deployment maturity.
+Both the reviewed and seven-preprint exclusion subsets have pairs for all eight generated-code and all 13 training-data headings when those alternatives are allowed. At 11 points, the original pairs for generated-code Robustness and Efficiency lose support. A listed alternative covers Robustness. The selected Efficiency mitigation study (S026) scored 10. The resulting 7/8 is coverage of the supplied examples. Finding additional examples would require a separate search within the retained papers.
 
-A separate upper-bound check removes all 18 overlapping papers, including 11 currently formally published papers. It is a deliberately broader removal scenario. “Mainly dependent” means strictly more than 50% of direct support is lost; exactly 50% is a boundary. “Pivotal” identifies exact, ranking, or evidence-type statements that fail even if a majority of support remains. Consult the claim-level rows rather than interpreting preserved high-level structures as unchanged fine-grained evidence.
+## Detailed checks
+
+See [individual claims](claim_dependency.csv), the [method analysis](method_leaf_sensitivity.csv) and the [publication snapshot](summary.json).

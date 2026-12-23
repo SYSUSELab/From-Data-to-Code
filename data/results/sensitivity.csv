@@ -1,0 +1,7 @@
+sample,papers,rq1,rq2,rq3_families,rq3_subtypes,rq3_studies,rq3_assignments,correctness,leading_outcome,rq4,rq4_memberships,rq5,rq5_memberships
+all,114,8,13,12,26,67,101,61,RQ1_COR,13,157,19,92
+reviewed,76,8,13,12,22,44,69,43,RQ1_COR,12,105,16,39
+exclude_overlap_preprints,107,8,13,12,25,62,94,58,RQ1_COR,13,149,19,83
+score_11,91,8,13,12,25,54,81,51,RQ1_COR,13,136,19,89
+archival,74,8,13,12,22,43,68,42,RQ1_COR,12,103,16,38
+exclude_all_overlap,96,8,13,12,24,56,85,52,RQ1_COR,13,136,18,77

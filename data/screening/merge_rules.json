@@ -1,0 +1,18 @@
+{
+  "rules": {
+    "database_entry_year_scope": "retain records entered no later than 2025; use Date Added To Xplore (or Online Date when absent) for IEEE Xplore and the first-upload published timestamp for arXiv; use the exported publication year as a proxy for ACM Digital Library, SpringerLink, and ScienceDirect because their exports contain no database-entry timestamp",
+    "equivalent_title": "case-folded Unicode alphanumeric tokens with equivalent ampersands, common LaTeX formatting, LLM/large-language-model wording, and selected spelling variants normalized",
+    "exact_arxiv_id": "arXiv identifier after removing URL syntax and version suffix",
+    "exact_doi": "case-insensitive DOI after removing DOI URL and prefix syntax",
+    "fuzzy_title_author_year": "conservative title similarity thresholds corroborated by author surnames and a publication-year distance of no more than three years",
+    "identifier_conflict_policy": "title-based matches are not merged when the resulting group would contain different non-empty DOI or arXiv identifiers",
+    "same_source_fuzzy_policy": "fuzzy matching does not merge two groups that already contain records from the same source"
+  },
+  "limitations": [
+    "The ScienceDirect input was already reduced from 120 raw exported entries to 64 unique source records in the preceding source-specific stage. Applying the year cutoff to those 64 records retained 26; the 120 raw entries are not inputs to this cross-source run.",
+    "The ACM Digital Library, SpringerLink, and ScienceDirect exports do not include the date when a record was added to the database. Their exported publication year is therefore the available cutoff proxy; exact database-entry dates cannot be established without new source records or retrieval logs.",
+    "The SpringerLink Authors column concatenates names without reliable separators. The workflow preserves that raw value and only uses conservative substring checks when another source supplies separable author names.",
+    "Different DOI values can represent distinct papers, conference/journal versions, or related reports. Such cases are retained and routed to manual review.",
+    "Fuzzy matching is heuristic. The accepted fuzzy pairs are listed with their scores, and lower-confidence plausible pairs remain in the manual-review CSV."
+  ]
+}

@@ -1,6 +1,8 @@
 # Release checks and figures
 
-Run commands from the repository root. `validate_release.py` requires Python 3.10+ and the standard library. It checks identities, membership counts, scoring agreement, normalized evidence links, branch totals, flow conservation, panel geometry, automation references, sensitivity counts, and the released data hashes.
+Run commands from the repository root. Use `python3 scripts/reproduce_synthesis.py` to reproduce the 15 result tables under `data/results/` and compare them with the published CSV files. To save the tables in a new directory, add `--out my-results`.
+
+`validate_release.py` requires Python 3.10+ and the standard library. It checks identities, membership counts, scoring agreement, normalized evidence links, branch totals, flow conservation, panel geometry, automation references, sensitivity counts, and the released data hashes.
 
 ```bash
 python3 scripts/validate_release.py

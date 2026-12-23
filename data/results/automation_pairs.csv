@@ -1,0 +1,127 @@
+sample,layer,group,heading,original_pair_retained,pair_with_listed_alternatives
+all,Generated code,,Correctness,1,1
+all,Generated code,,Security,1,1
+all,Generated code,,Compliance,1,1
+all,Generated code,,Robustness,1,1
+all,Generated code,,Maintainability,1,1
+all,Generated code,,Understandability,1,1
+all,Generated code,,Efficiency,1,1
+all,Generated code,,Generation Derailment,1,1
+all,Training data,Code attribute,Correctness,1,1
+all,Training data,Code attribute,Security,1,1
+all,Training data,Code attribute,Compliance,1,1
+all,Training data,Code attribute,Robustness,1,1
+all,Training data,Code attribute,Maintainability,1,1
+all,Training data,Code attribute,Understandability,1,1
+all,Training data,Code attribute,Efficiency,1,1
+all,Training data,Non-code attribute,Compliance and Security Risks (Textual),1,1
+all,Training data,Non-code attribute,Distribution Imbalance Issues,1,1
+all,Training data,Non-code attribute,Redundancy Issues,1,1
+all,Training data,Non-code attribute,Inadequate Diversity,1,1
+all,Training data,Non-code attribute,Data Contamination Risks,1,1
+all,Training data,Non-code attribute,Low-Value Data,1,1
+reviewed,Generated code,,Correctness,1,1
+reviewed,Generated code,,Security,1,1
+reviewed,Generated code,,Compliance,1,1
+reviewed,Generated code,,Robustness,0,1
+reviewed,Generated code,,Maintainability,1,1
+reviewed,Generated code,,Understandability,0,1
+reviewed,Generated code,,Efficiency,1,1
+reviewed,Generated code,,Generation Derailment,0,1
+reviewed,Training data,Code attribute,Correctness,1,1
+reviewed,Training data,Code attribute,Security,1,1
+reviewed,Training data,Code attribute,Compliance,0,1
+reviewed,Training data,Code attribute,Robustness,1,1
+reviewed,Training data,Code attribute,Maintainability,1,1
+reviewed,Training data,Code attribute,Understandability,0,1
+reviewed,Training data,Code attribute,Efficiency,1,1
+reviewed,Training data,Non-code attribute,Compliance and Security Risks (Textual),0,1
+reviewed,Training data,Non-code attribute,Distribution Imbalance Issues,0,1
+reviewed,Training data,Non-code attribute,Redundancy Issues,0,1
+reviewed,Training data,Non-code attribute,Inadequate Diversity,1,1
+reviewed,Training data,Non-code attribute,Data Contamination Risks,0,1
+reviewed,Training data,Non-code attribute,Low-Value Data,0,1
+exclude_overlap_preprints,Generated code,,Correctness,1,1
+exclude_overlap_preprints,Generated code,,Security,1,1
+exclude_overlap_preprints,Generated code,,Compliance,1,1
+exclude_overlap_preprints,Generated code,,Robustness,0,1
+exclude_overlap_preprints,Generated code,,Maintainability,1,1
+exclude_overlap_preprints,Generated code,,Understandability,1,1
+exclude_overlap_preprints,Generated code,,Efficiency,1,1
+exclude_overlap_preprints,Generated code,,Generation Derailment,0,1
+exclude_overlap_preprints,Training data,Code attribute,Correctness,1,1
+exclude_overlap_preprints,Training data,Code attribute,Security,1,1
+exclude_overlap_preprints,Training data,Code attribute,Compliance,1,1
+exclude_overlap_preprints,Training data,Code attribute,Robustness,1,1
+exclude_overlap_preprints,Training data,Code attribute,Maintainability,1,1
+exclude_overlap_preprints,Training data,Code attribute,Understandability,1,1
+exclude_overlap_preprints,Training data,Code attribute,Efficiency,1,1
+exclude_overlap_preprints,Training data,Non-code attribute,Compliance and Security Risks (Textual),1,1
+exclude_overlap_preprints,Training data,Non-code attribute,Distribution Imbalance Issues,1,1
+exclude_overlap_preprints,Training data,Non-code attribute,Redundancy Issues,1,1
+exclude_overlap_preprints,Training data,Non-code attribute,Inadequate Diversity,1,1
+exclude_overlap_preprints,Training data,Non-code attribute,Data Contamination Risks,1,1
+exclude_overlap_preprints,Training data,Non-code attribute,Low-Value Data,1,1
+score_11,Generated code,,Correctness,1,1
+score_11,Generated code,,Security,1,1
+score_11,Generated code,,Compliance,1,1
+score_11,Generated code,,Robustness,0,1
+score_11,Generated code,,Maintainability,1,1
+score_11,Generated code,,Understandability,1,1
+score_11,Generated code,,Efficiency,0,0
+score_11,Generated code,,Generation Derailment,1,1
+score_11,Training data,Code attribute,Correctness,1,1
+score_11,Training data,Code attribute,Security,1,1
+score_11,Training data,Code attribute,Compliance,1,1
+score_11,Training data,Code attribute,Robustness,1,1
+score_11,Training data,Code attribute,Maintainability,1,1
+score_11,Training data,Code attribute,Understandability,1,1
+score_11,Training data,Code attribute,Efficiency,1,1
+score_11,Training data,Non-code attribute,Compliance and Security Risks (Textual),1,1
+score_11,Training data,Non-code attribute,Distribution Imbalance Issues,1,1
+score_11,Training data,Non-code attribute,Redundancy Issues,1,1
+score_11,Training data,Non-code attribute,Inadequate Diversity,1,1
+score_11,Training data,Non-code attribute,Data Contamination Risks,1,1
+score_11,Training data,Non-code attribute,Low-Value Data,1,1
+archival,Generated code,,Correctness,1,1
+archival,Generated code,,Security,1,1
+archival,Generated code,,Compliance,1,1
+archival,Generated code,,Robustness,0,1
+archival,Generated code,,Maintainability,1,1
+archival,Generated code,,Understandability,0,1
+archival,Generated code,,Efficiency,1,1
+archival,Generated code,,Generation Derailment,0,1
+archival,Training data,Code attribute,Correctness,1,1
+archival,Training data,Code attribute,Security,1,1
+archival,Training data,Code attribute,Compliance,0,1
+archival,Training data,Code attribute,Robustness,1,1
+archival,Training data,Code attribute,Maintainability,1,1
+archival,Training data,Code attribute,Understandability,0,1
+archival,Training data,Code attribute,Efficiency,1,1
+archival,Training data,Non-code attribute,Compliance and Security Risks (Textual),0,1
+archival,Training data,Non-code attribute,Distribution Imbalance Issues,0,1
+archival,Training data,Non-code attribute,Redundancy Issues,0,1
+archival,Training data,Non-code attribute,Inadequate Diversity,1,1
+archival,Training data,Non-code attribute,Data Contamination Risks,0,1
+archival,Training data,Non-code attribute,Low-Value Data,0,1
+exclude_all_overlap,Generated code,,Correctness,1,1
+exclude_all_overlap,Generated code,,Security,1,1
+exclude_all_overlap,Generated code,,Compliance,1,1
+exclude_all_overlap,Generated code,,Robustness,0,0
+exclude_all_overlap,Generated code,,Maintainability,1,1
+exclude_all_overlap,Generated code,,Understandability,1,1
+exclude_all_overlap,Generated code,,Efficiency,1,1
+exclude_all_overlap,Generated code,,Generation Derailment,0,1
+exclude_all_overlap,Training data,Code attribute,Correctness,1,1
+exclude_all_overlap,Training data,Code attribute,Security,1,1
+exclude_all_overlap,Training data,Code attribute,Compliance,1,1
+exclude_all_overlap,Training data,Code attribute,Robustness,1,1
+exclude_all_overlap,Training data,Code attribute,Maintainability,1,1
+exclude_all_overlap,Training data,Code attribute,Understandability,1,1
+exclude_all_overlap,Training data,Code attribute,Efficiency,1,1
+exclude_all_overlap,Training data,Non-code attribute,Compliance and Security Risks (Textual),1,1
+exclude_all_overlap,Training data,Non-code attribute,Distribution Imbalance Issues,1,1
+exclude_all_overlap,Training data,Non-code attribute,Redundancy Issues,1,1
+exclude_all_overlap,Training data,Non-code attribute,Inadequate Diversity,1,1
+exclude_all_overlap,Training data,Non-code attribute,Data Contamination Risks,1,1
+exclude_all_overlap,Training data,Non-code attribute,Low-Value Data,1,1

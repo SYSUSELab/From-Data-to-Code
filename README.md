@@ -11,7 +11,7 @@ This repository accompanies **“Bridging Generation and Training: A Systematic 
 
 Training-data quality is one contributor to generated-code outcomes alongside architecture, optimization and alignment, prompting and inference context, and decoding. The synthesis distinguishes controlled interventions, corpus audits, output comparisons, secondary syntheses, and authors' interpretations.
 
-The documentation and result package reflect the major-revision synthesis. The [May 2026 preprint](https://arxiv.org/abs/2605.05267) and [archived PDF](paper/From-Data-to-Code.pdf) record the original version and have different taxonomy and mapping counts.
+The documentation and result package reflect the revised synthesis. The [May 2026 preprint](https://arxiv.org/abs/2605.05267) and [archived PDF](paper/From-Data-to-Code.pdf) record the original version and have different taxonomy and mapping counts.
 
 ## Findings
 
@@ -19,19 +19,19 @@ The documentation and result package reflect the major-revision synthesis. The [
 |:---|:---|:---|
 | RQ1: Generated-code quality | Correctness, Security, Compliance, Robustness, Maintainability, Understandability, Efficiency, Generation Derailment | [195 paper–dimension memberships](data/rq1_code_quality.csv) |
 | RQ2: Training-data quality | Seven code-attribute and six non-code/corpus headings | [165 paper–heading memberships](data/rq2_data_quality.csv) |
-| RQ3: Data-to-code relationships | 12 recurring families; 101 assignments from 67 papers | [Definitions and evidence guide](data/rq3/README.md) |
+| RQ3: Data-to-code relationships | 12 families; 101 assignments from 67 papers | [Definitions and evidence guide](data/rq3/README.md) |
 | RQ4: Detection | Execution, static and corpus audits, model evaluation, learned scorers, and human review | [Detection guide](https://SYSUSELab.github.io/From-Data-to-Code/detection.html) |
 | RQ5: Mitigation | Data construction, model adaptation, generation controls, and repair | [Mitigation guide](https://SYSUSELab.github.io/From-Data-to-Code/governance.html) |
 
 ![Paper collection and filtering](images/paper_collection.png)
 
-Searches cover database publications through **December 31, 2025**. The 2,298 retrieved records became 2,114 unique records, then 122 eligible papers. Snowballing completed in February 2026 added 12 candidates. Quality assessment retained 114 of 134 candidates at a consensus threshold of 10/16. Independent pre-consensus totals from three reviewers yield interval Krippendorff's **alpha = 0.717**.
+We searched the five databases in early January 2026 for publications through **December 31, 2025**. The 2,298 retrieved records became 2,114 unique records, then 122 eligible papers. Snowballing completed in February 2026 added 12 candidates. Quality assessment retained 114 of 134 candidates at a consensus threshold of 10/16. Independent pre-consensus totals from three reviewers yield interval Krippendorff's **alpha = 0.717**.
 
 ## Data-to-code relationships
 
 ![Relationships between training-data conditions and generated-code outcomes](images/sankey.png)
 
-One assignment is a unique **(paper, family, RQ2 source, RQ1 outcome)** combination. Repeated supporting passages count once. The 101 assignments connect to 105 used evidence records through 107 normalized links. Sankey widths indicate literature coverage; they do not estimate causal strength, effect size, or defect prevalence.
+One assignment is a unique **(paper, family, RQ2 source, RQ1 outcome)** combination. Repeated supporting passages count once. The 101 assignments connect to 105 used evidence records through 108 normalized links. Sankey widths indicate literature coverage; they do not estimate causal strength, effect size, or defect prevalence.
 
 | Relationship family | Assignments | Share |
 |:---|---:|---:|
@@ -49,6 +49,10 @@ One assignment is a unique **(paper, family, RQ2 source, RQ1 outcome)** combinat
 | Robustness-Pattern Associations | 2 | 1.98% |
 
 Shares are independently rounded and sum to 99.99%. [Explore the interactive graph](https://SYSUSELab.github.io/From-Data-to-Code/figures/rq3/sankey.html), [download the manuscript figure](images/sankey.pdf), or inspect the [assignment table](data/rq3/study_mapping_assignments.csv).
+
+## Evidence and sensitivity
+
+The [evidence index](data/results/assignment_trace.csv) links each assignment to its basis, source and rationale. The [subset comparison](data/results/sensitivity.csv) covers verified peer review, author overlap and the quality threshold. The [selection guide](data/screening/README.md) explains the de-duplication tables for the later exports. Run `python3 scripts/reproduce_synthesis.py` to check these results offline.
 
 ## Result package
 
@@ -90,7 +94,7 @@ bundle install
 bundle exec jekyll serve
 ```
 
-The [validation report](data/validation_report.md), [data checksums](data/checksums.json), and [source provenance](data/provenance.json) support review. No private reviewer correspondence, raw database exports, full-text paper collection, candidate mappings, or batch working files are part of this package.
+The [validation report](data/validation_report.md), [data checksums](data/checksums.json), and [source provenance](data/provenance.json) support review. No private reviewer correspondence, raw database exports, full-text paper collection, or batch working files are part of this package.
 
 ## Contributing
 

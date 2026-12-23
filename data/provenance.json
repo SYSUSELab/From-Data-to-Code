@@ -1,6 +1,6 @@
 {
   "source_commit": "2b556a1aebfccffaef4e99ea448a880c5d800ee6",
-  "source_snapshot_note": "Major-revision manuscript and final result tables; current publication status is frozen at 2026-08-29.",
+  "source_snapshot_note": "The original sources and hashes below document the starting tables. The subsequent release changes are listed under synthesis_update. Publication status is frozen at 2026-08-29.",
   "transformations": [
     "Project final tables into an English-only result package.",
     "Keep the 105 evidence rows linked to the 101 frozen assignments.",
@@ -156,5 +156,14 @@
       "correction": "Use DOI 10.1145/3524842.3528470 and May 2022, as printed on the included ACM paper and in manuscript bibliography key 10. The source register had a page-title string in its URL field and January 2025 as its date; the two RQ1 plotting memberships use the corrected date. Category membership and counts are unchanged.",
       "evidence_url": "https://doi.org/10.1145/3524842.3528470"
     }
-  ]
+  ],
+  "synthesis_update": {
+    "base_release": "0f33343f6042203d08e08ce09d61226ed62189a4",
+    "screening": "Selected fields and recorded match evidence from the later exports.",
+    "attribution": "Assign the two code benchmark experiments (PA0009 and PA0050) and the corresponding RQ1 and RQ2 Correctness memberships to S077, Aryabumi et al. The included register and scores are unchanged.",
+    "rq3": "One evidence decision and a rationale per assignment. PA0081 also links to the task-type ablation in E0130. There are 108 links to 105 evidence records. The 101 graph weights are unchanged.",
+    "automation": "Use S032 for generated-code Compliance. Replace S034 in Decoding-Time Intervention with S032 in Feedback-Guided Regeneration.",
+    "sensitivity": "Recompute the six subsets from the recorded study codes, publication status and scores.",
+    "results": "python3 scripts/reproduce_synthesis.py"
+  }
 }

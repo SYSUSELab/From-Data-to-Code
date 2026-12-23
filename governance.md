@@ -21,6 +21,8 @@ Mitigation can act during dataset construction, model training, or generation. T
 
 ## Generated-code mitigation
 
+For Compliance, Solar detects differences in program decisions when a sensitive attribute changes. It uses those test results to guide code regeneration. The [example and implementation]({{ '/data/automation/' | relative_url }}) describe this specific outcome.
+
 Data-level mitigation is detailed in the next section. Its effect on generated code requires training and held-out output evaluation.
 
 {% include method_table.html scope='generated_code_mitigation' %}

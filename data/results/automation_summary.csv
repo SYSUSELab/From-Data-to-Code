@@ -1,0 +1,13 @@
+sample,layer,headings,fixed_pairs,with_alternatives
+all,Generated code,8,8,8
+all,Training data,13,13,13
+reviewed,Generated code,8,5,8
+reviewed,Training data,13,6,13
+exclude_overlap_preprints,Generated code,8,6,8
+exclude_overlap_preprints,Training data,13,13,13
+score_11,Generated code,8,6,7
+score_11,Training data,13,13,13
+archival,Generated code,8,5,8
+archival,Training data,13,6,13
+exclude_all_overlap,Generated code,8,6,7
+exclude_all_overlap,Training data,13,13,13

@@ -18,8 +18,8 @@ generated_code_mitigation_03,generated_code_mitigation,Model-Level Mitigation > 
 generated_code_mitigation_04,generated_code_mitigation,Generation-Level Mitigation > Pre-Generation > Prompt Constraints,Prompt Constraints,4
 generated_code_mitigation_05,generated_code_mitigation,Generation-Level Mitigation > Pre-Generation > Privacy-Preserving Input Transformation,Privacy-Preserving Input Transformation,1
 generated_code_mitigation_06,generated_code_mitigation,Generation-Level Mitigation > Pre-Generation > Retrieval-Augmented Generation,Retrieval-Augmented Generation,5
-generated_code_mitigation_07,generated_code_mitigation,Generation-Level Mitigation > In-Generation > Decoding-Time Intervention,Decoding-Time Intervention,4
-generated_code_mitigation_08,generated_code_mitigation,Generation-Level Mitigation > Post-Generation > Feedback-Guided Regeneration,Feedback-Guided Regeneration,3
+generated_code_mitigation_07,generated_code_mitigation,Generation-Level Mitigation > In-Generation > Decoding-Time Intervention,Decoding-Time Intervention,3
+generated_code_mitigation_08,generated_code_mitigation,Generation-Level Mitigation > Post-Generation > Feedback-Guided Regeneration,Feedback-Guided Regeneration,4
 generated_code_mitigation_09,generated_code_mitigation,Generation-Level Mitigation > Post-Generation > Deterministic Repair and Transformation,Deterministic Repair and Transformation,2
 training_data_mitigation_01,training_data_mitigation,Data Cleaning and Filtering > Execution-Feedback-Based Filtering,Execution-Feedback-Based Filtering,6
 training_data_mitigation_02,training_data_mitigation,"Data Cleaning and Filtering > Deterministic Validation, Filtering, Sanitization, and Deduplication","Deterministic Validation, Filtering, Sanitization, and Deduplication",15

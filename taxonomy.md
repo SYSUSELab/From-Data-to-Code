@@ -16,7 +16,7 @@ RQ1 describes generated-code outcomes. RQ2 describes properties of training samp
 |:---|:---|
 | [Correctness](#papers-rq1_cor) | Syntax, logic, API, or dependency failures under task-required conditions |
 | [Security](#papers-rq1_sec) | Weaknesses permitting unauthorized access, disclosure, alteration, or unsafe execution |
-| [Compliance](#papers-rq1_com) | Licensing, privacy, harmful-content, or other rights-related problems |
+| [Compliance](#papers-rq1_com) | Licensing, privacy, discriminatory behavior, harmful content and other rights-related problems |
 | [Robustness](#papers-rq1_rob) | Failure to tolerate abnormal inputs, boundary cases, or runtime disruption |
 | [Maintainability](#papers-rq1_mai) | Structure or coupling that makes modification and extension difficult |
 | [Understandability](#papers-rq1_und) | Naming, comments, or expressions that obscure intent |
